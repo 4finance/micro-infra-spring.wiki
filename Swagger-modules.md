@@ -1,7 +1,7 @@
-#### Swagger modules (micro-infra-spring-swagger / micro-infra-spring-swagger-ui)
+#### Swagger modules
 
 - [Swagger - API documentation](#swagger---api-documentation) - module __micro-infra-spring-swagger__ 
-- [Swagger UI](#swagger---ui) - module __micro-infra-spring-swagger-ui__
+- [Swagger UI](#swagger-ui) - module __micro-infra-spring-swagger-ui__
 
 
 ***
