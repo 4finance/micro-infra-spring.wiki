@@ -1,0 +1,11 @@
+#### Base modules (micro-infra-spring-base)
+
+- [Service discovery](#service-discovery)
+- [Spring environment setup](#spring-environment-setup)
+- [Health check](#health-check)
+- [Metrics publishing](#metrics-publishing)
+- [Controller exceptions handling and JSON View resolving](#controller-exceptions-handling-and-json-view-resolving)
+- [CorrelationId setting](#correlationid-setting)
+- [Request body logging](#request-body-logging)
+- [Customized rest template](#customized-rest-template)
+- [Abstraction over RestTemplate - bound with service discovery](#abstraction-over-resttemplate---bound-with-service-discovery)
