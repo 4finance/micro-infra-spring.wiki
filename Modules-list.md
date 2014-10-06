@@ -1,3 +1,3 @@
-- base
+- [Base module](https://github.com/4finance/micro-infra-spring/wiki/Base-module)
 - Swagger
-- additional
+- Additional modules
