@@ -281,6 +281,8 @@ Sometimes exceptions roam around like crazy in your system and might forget to c
 
 You are a good programmer so most likely you are using some JSR validation implementations. That's great and we'll be happy to present those errors in a nice way.
 
+Beware that this module is not included in default configuration.
+
 ### Example of usage
 
 Let's assume that we have a following controller
