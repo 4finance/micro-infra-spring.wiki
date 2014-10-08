@@ -17,7 +17,7 @@ You're using Spring Reactor? Good for you! Are you using __ringBuffer__ as your 
   
 __NOTE!!__
 
->> This approach works only for Spring Reactor Java based approach!!!
+> This approach works only for Spring Reactor Java based approach!!!
 
 ### Example of usage
 
