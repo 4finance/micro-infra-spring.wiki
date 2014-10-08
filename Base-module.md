@@ -4,7 +4,8 @@
 - [Spring environment setup](#spring-environment-setup)
 - [Health check](#health-check)
 - [Metrics publishing](#metrics-publishing)
-- [Controller exceptions handling and JSON View resolving](#controller-exceptions-handling-and-json-view-resolving)
+- [Controller exceptions handling](#controller-exceptions-handling)
+- [JSON View resolving](#json-view-resolving)
 - [CorrelationId setting](#correlationid-setting)
 - [Request body logging](#request-body-logging)
 - [Customized rest template](#customized-rest-template)
@@ -272,7 +273,7 @@ class MyModuleConfiguration {
 }
 ```
 
-## Controller exceptions handling and JSON View resolving
+## Controller exceptions handling
 
 ### Description
 
@@ -311,7 +312,7 @@ If validation fails we throw __BadParametersException__ that we catch in __Contr
 
 ### Module configuration
 
-If you want to use only this module just add a dependency:
+If you want to use this module just add a dependency:
 
 ```
 repositories {
@@ -323,8 +324,7 @@ dependencies {
 }
 ```
 
-#### Controller exceptions handling 
-If you want to setup only this module you have to either
+and either
 
 component scan over __com.ofg.infrastructure.web.exception__:
 
@@ -344,8 +344,27 @@ class MyModuleConfiguration {
 }
 ```
 
-#### JSON View resolving
-If you want to setup only this module you have to either
+## JSON View resolving
+
+### Description
+
+Configures JSON serialization for objects returned by controllers' methods.
+
+### Module configuration
+
+If you want to setup only this module just add a dependency:
+
+```
+repositories {
+    jcenter()
+}
+
+dependencies {
+    compile 'com.ofg:micro-infra-spring-base:0.4.1'
+}
+```
+
+and either
 
 component scan over __com.ofg.infrastructure.web.view__:
 
