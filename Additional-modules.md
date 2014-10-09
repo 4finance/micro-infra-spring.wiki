@@ -3,6 +3,9 @@
 #### Reactor module (micro-infra-spring-reactor)
 
 - [CorrelationId setting for Spring Reactor](#correlationid-setting-for-spring-reactor)
+
+#### Apache Camel module (micro-infra-camel)
+
 - [CorrelationId setting for Apache Camel with Spring](#correlationid-setting-for-apache-camel-with-spring)
 
 ***
