@@ -144,7 +144,7 @@ or add the configuration explicitly
 
 ```
 @Configuration
-@Import(com.ofg.infrastructure.camel.CorrelationIdOnCamelRouteConfiguration)
+@Import(com.ofg.infrastructure.camel.CorrelationIdOnCamelRouteConfiguration.class)
 class MyModuleConfiguration {
 }
 ```
