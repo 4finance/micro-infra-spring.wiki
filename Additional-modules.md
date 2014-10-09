@@ -3,7 +3,7 @@
 #### Reactor module (micro-infra-spring-reactor)
 
 - [CorrelationId setting for Spring Reactor](#correlationid-setting-for-spring-reactor)
-
+- [CorrelationId setting for Apache Camel with Spring](#correlationid-setting-for-apache-camel-with-spring)
 
 ***
 
@@ -91,3 +91,17 @@ or add the configuration explicitly
 class MyModuleConfiguration {
 }
 ```
+
+## CorrelationId setting for Apache Camel with Spring
+
+### Description
+
+TODO
+
+### Example of usage
+
+TODO   
+
+### Module configuration
+
+TODO
