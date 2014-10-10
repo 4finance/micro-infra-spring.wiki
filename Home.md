@@ -1,10 +1,22 @@
 ##Welcome to the micro-infra-spring wiki!
 
 Here you can find detailed information about the project:
-- [How to use it](https://github.com/4finance/micro-infra-spring/wiki/How-to-use-it)
-- Modules list:
-   - [Base module](https://github.com/4finance/micro-infra-spring/wiki/Base-module)
-   - Swagger modules
-     - [[Swagger API documentation]]
-     - [[Swagger UI]]
-   - [Additional modules](https://github.com/4finance/micro-infra-spring/wiki/additional-modules)
+* [[How to use it]]
+* Modules:
+  * Base
+    * [[Service discovery]]
+    * [[Spring Environment setup]]
+    * [[Health check]]
+    * [[Metrics publishing]]
+    * [[Controller exceptions handling]]
+    * [[JSON View resolving]]
+    * [[CorrelationId setting]]
+    * [[Request body logging]]
+    * [[Customized REST template]]
+    * [[Abstraction over RestTemplate: bound with service discovery]]
+  * Swagger
+    * [[Swagger API documentation]]
+    * [[Swagger UI]]
+  * Additional
+    * [[CorrelationId for Spring Reactor]]
+    * [[CorrelationId for Apache Camel with Spring]]
