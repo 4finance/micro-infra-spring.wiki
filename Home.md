@@ -4,5 +4,7 @@ Here you can find detailed information about the project:
 - [How to use it](https://github.com/4finance/micro-infra-spring/wiki/How-to-use-it)
 - Modules list:
    - [Base module](https://github.com/4finance/micro-infra-spring/wiki/Base-module)
-   - [Swagger modules](https://github.com/4finance/micro-infra-spring/wiki/Swagger-modules)
+   - Swagger modules
+     - [[Swagger API documentation]]
+     - [[Swagger UI]]
    - [Additional modules](https://github.com/4finance/micro-infra-spring/wiki/additional-modules)
