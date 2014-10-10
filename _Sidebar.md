@@ -1,0 +1,19 @@
+* [[How to use it]]
+* Modules:
+  * Base
+    * [[Service discovery]]
+    * [[Spring Environment setup]]
+    * [[Health check]]
+    * [[Metrics publishing]]
+    * [[Controller exceptions handling]]
+    * [[JSON View resolving]]
+    * [[CorrelationId setting]]
+    * [[Request body logging]]
+    * [[Customized REST template]]
+    * [[Abstraction over RestTemplate: bound with service discovery]]
+  * Swagger
+    * [[Swagger API documentation]]
+    * [[Swagger UI]]
+  * Additional
+    * [[CorrelationId for Spring Reactor]]
+    * [[CorrelationId for Apache Camel with Spring]]
