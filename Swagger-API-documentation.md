@@ -1,5 +1,3 @@
-## Swagger - API documentation
-
 ### Description
 
 Imagine that you are entering to a new project and would like to check how does the outside world communicate with your Spring application. How would you do it? How would you test your application? You can search your code for @Controller annotated methods but we don't like to do lame stuff - we are too cool to do that.
