@@ -1,6 +1,89 @@
-TODO
+How to test it
 ======
 
-- Consumer Driven Contracts
-- Micro Deps Spring Test config
-- Show some examples
+If your application starts using our libs then for sure you will ask a question - how on earth can I test it? Don't worry - we come to the 
+
+# Micro Deps Spring Test config
+
+The idea of the libraries that we create is simplicity. We want you to do the minimal work possible. That's why we provide as a part of the [micro-deps-spring-config](https://github.com/4finance/micro-deps-spring-config) project the [micro-deps-spring-test-config module](https://github.com/4finance/micro-deps-spring-config#micro-deps-spring-test-config). 
+
+It provides base classes that you can extend both for you JUnit and Spock tests. It sets up basic Spring stuff with proper profiles (we assume that when doing integration tests we use the 'test' profile) and configurations with Wiremock as a bean. It also gives you an easy way to stub interactions of that Wiremock instance.
+
+# Consumer Driven Contracts
+
+First thing to remember is that *micro-infra-spring* follows the [Consumer Driven Contracts approach](http://martinfowler.com/articles/consumerDrivenContracts.html). Meaning that it will search for stubs in the provided repository (for more information on the properties check out [Stub Runner Spring wiki](https://github.com/4finance/stub-runner-spring/wiki/How-to-use-it). 
+
+Scared already? Don't be! It's all totally transparent for you! Just provide a couple of properties and you're ready to go.
+
+# Examples
+
+I takes 3 simple steps to make your life better:
+
+## 1. Add dependencies
+
+Add micro-infra-spring to your classpath with micro-deps-spring-test-config module too:
+
+```
+compile 'com.ofg:micro-infra-spring-base:0.5.1'
+
+testCompile 'com.ofg:micro-deps-spring-test-config:0.4.6'
+```
+
+Of course you need to have your microservice descriptor present on the classpath (e.g. *microservice.json*).
+
+# 2. Set up properties
+
+Set up properties that will define where your stub definitions lay in a JAR containing repository (e.g. Nexus):
+
+```
+# stubRepositoryRoot root URL from where the JAR with stub mappings will be downloaded
+stubrunner.stubs.repository.root=http://nexus.4finance.net/content/repositories/Pipeline
+
+# stubsGroup group name of the dependency containing stub mappings
+stubrunner.stubs.group=com.ofg
+
+# stubsModule module name of the dependency containing stub mappings
+stubrunner.stubs.module=stub-definitions
+```
+
+# 3. Write your tests - enjoy!
+
+It's enough to just write your test and extend our base test classes:
+
+Spock with Spring Boot based application:
+
+```
+package com.ofg.base
+
+import com.ofg.infrastructure.base.MvcWiremockIntegrationSpec
+// Some @EnableAutoConfiguration annotated class
+import com.ofg.microservice.Application
+import org.springframework.boot.test.SpringApplicationContextLoader
+import org.springframework.test.context.ContextConfiguration
+
+@ContextConfiguration(classes = [Application], loader = SpringApplicationContextLoader)
+class AcceptanceSpec extends MvcWiremockIntegrationSpec {
+   // Your stuff
+}
+```
+
+JUnit example of Spring Boot based application:
+
+```
+package com.ofg.base
+
+import com.ofg.infrastructure.base.MvcWiremockIntegrationSpec
+// Some @EnableAutoConfiguration annotated class
+import com.ofg.microservice.Application
+import org.springframework.test.context.ContextConfiguration
+import org.springframework.test.context.junit4.SpringJUnit4ClassRunner
+import org.springframework.boot.test.SpringApplicationConfiguration
+import org.springframework.boot.test.IntegrationTest
+
+@RunWith(SpringJUnit4ClassRunner.class)
+@SpringApplicationConfiguration(classes = { Application })
+@IntegrationTest
+class AcceptanceSpec extends MvcWiremockIntegrationSpec {
+   // Your stuff
+}
+```
