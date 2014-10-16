@@ -2,6 +2,7 @@
 
 Here you can find detailed information about the project:
 * [[How to use it]]
+* [[How to test it]]
 * Modules:
   * Base
     * [[Service discovery]]
