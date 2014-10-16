@@ -1,4 +1,5 @@
 * [[How to use it]]
+* [[How to test it]]
 * Modules:
   * Base
     * [[Service discovery]]
