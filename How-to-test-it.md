@@ -1,7 +1,7 @@
 How to test it
 ======
 
-If your application starts using our libs then for sure you will ask a question - how on earth can I test it? Don't worry - we come to the 
+If your application starts using our libs then for sure you will ask a question - how on earth can I test it? Don't worry - we come to the rescue.
 
 # Micro Deps Spring Test config
 
