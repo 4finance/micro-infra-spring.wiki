@@ -2,7 +2,9 @@
 
 It's nice to know that your application is up and running, isn't it? We monitor our microservices via Zabbix that pings to our controllers. If you want to you can do the same by picking this module.
 
-In __HealthCheckConfiguration__ we are registering a __PingController__ that if you send a __GET__ request to __/ping__ it will respond with __OK__ if it's alive.
+In __HealthCheckConfiguration__ we are registering two controllers:
+* __PingController__ that if you send a __GET__ request to __/ping__ it will respond with __OK__ if it's alive,
+* __CollaboratorsConnectivityController__ sending back connection status with other services on every __GET__ request sent to __/collaborators__
 
 
 ### Module configuration
