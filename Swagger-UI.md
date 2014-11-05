@@ -24,7 +24,7 @@ window.authorizations.add("key", new ApiKeyAuthorization("someHeaderKey", "someH
 
 If you want to use only this module just add a dependency:
 
-```
+```groovy
 repositories {
     jcenter()
 }
