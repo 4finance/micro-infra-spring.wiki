@@ -10,7 +10,7 @@ Beware that this module is not included in default configuration.
 
 Let's assume that we have a following controller
 
-```
+```java
 @RestController
 class TestController {
     @RequestMapping(value = "/test", produces = "application/json", method = RequestMethod.POST)
@@ -39,7 +39,7 @@ If validation fails we throw __BadParametersException__ that we catch in __Contr
 
 If you want to use this module just add a dependency:
 
-```
+```groovy
 repositories {
     jcenter()
 }
@@ -51,7 +51,7 @@ dependencies {
 
 and enable this this feature
 
-```
+```java
 @Configuration
 @EnableExceptionHandler
 class MyWebAppConfiguration {
