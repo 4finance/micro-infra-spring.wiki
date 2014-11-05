@@ -6,7 +6,7 @@ Configures JSON serialization for objects returned by controllers' methods.
 
 If you want to setup only this module just add a dependency:
 
-```
+```groovy
 repositories {
     jcenter()
 }
@@ -18,7 +18,7 @@ dependencies {
 
 and enable this feature via annotation:
 
-```
+```java
 @Configuration
 @EnableJSONViewResolver
 class MyWebAppConfiguration {
