@@ -141,22 +141,19 @@ class MyWebAppConfiguration {
 
 ##How to use only parts of it?
 
-If you want to just profit only from the selected modules (if that's actually possible) either
-
-component scan over __com.ofg.infrastructure.(selected_module)__:
+If you want to just profit only from the selected modules (if that's actually possible) by enabling specific feature.
 
 ```
 @Configuration
-@ComponentScan("com.ofg.infrastructure.metrics")
-class MyWebAppConfiguration {
+@EnableMetrics
+class FooConfiguration {
 }
 ```
 
-or add the configuration explicitly
-
 ```
 @Configuration
-@Import(com.ofg.infrastructure.metrics.registry.MetricsRegistryConfiguration)
-class MyMetricsRegistryConfiguration {
+@EnableHealthCheck
+@EnableControllerException
+class FooConfiguration {
 }
 ```
