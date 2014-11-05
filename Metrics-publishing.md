@@ -15,7 +15,7 @@ As a Spring bean we are providing beans (including __MetricRegistry__ that is re
 
 Sample metric gathering class (extract from [Boot microservice template](https://github.com/4finance/boot-microservice/)):
 
-```
+```java
 class MatchProbabilityMetrics {
 
     private final Map<PlaceResolutionProbability, Meter> probabilityMeters = [:]
@@ -73,7 +73,7 @@ metrics.path.app=service-name
 
 If you want to use only this module just add a dependency:
 
-```
+```groovy
 repositories {
     jcenter()
 }
@@ -85,7 +85,7 @@ dependencies {
 
 and enable this feature via annotation:
 
-```
+```java
 @Configuration
 @EnableHealthCheck
 class MyWebAppConfiguration {
