@@ -14,7 +14,7 @@ Example of usage for the following scenario:
    - We have a __MySender__ class that sends an __com.ofg.infrastructure.reactor.event.ReactorEvent__ using Reactor
    - We have a __MySubscriber__ class that subscribes to 'key' channel and executes logic from the annotated method
    
-```
+```java
 @Configuration
 @EnableReactor
 @ComponentScan
@@ -50,7 +50,7 @@ class MySubscriber {
 
 If you want to use only this module just add a dependency:
 
-```
+```groovy
 repositories {
     jcenter()
 }
@@ -64,7 +64,7 @@ and either
 
 component scan over __com.ofg.infrastructure.reactor__:
 
-```
+```java
 @Configuration
 @ComponentScan("com.ofg.infrastructure.reactor")
 class MyWebAppConfiguration {
@@ -73,7 +73,7 @@ class MyWebAppConfiguration {
 
 or add the configuration explicitly
 
-```
+```java
 @Configuration
 @Import(com.ofg.infrastructure.reactor.aspect.ReactorAspectConfiguration)
 class MyModuleConfiguration {
