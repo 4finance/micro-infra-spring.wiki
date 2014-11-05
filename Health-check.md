@@ -11,7 +11,7 @@ Annotation `@EnableHealthCheck` imports __HealthCheckConfiguration__ , that are 
 
 If you want to use only this module just add a dependency:
 
-```
+```groovy
 repositories {
     jcenter()
 }
@@ -23,7 +23,7 @@ dependencies {
 
 and enable this feature via annotation:
 
-```
+```java
 @Configuration
 @EnableHealthCheck
 class MyWebAppConfiguration {
