@@ -97,26 +97,16 @@ repositories {
 }
 
 dependencies {
-    compile 'com.ofg:micro-infra-spring-base:0.4.1'
+    compile 'com.ofg:micro-infra-spring-base:0.5.5-SNAPSHOT'
 }
 ```
 
-and either
-
-component scan over __com.ofg.infrastructure.web.resttemplate.fluent__:
+and enable this via annotation:
 
 ```
 @Configuration
-@ComponentScan("com.ofg.infrastructure.web.resttemplate.fluent")
+@EnableServiceRestClient
 class MyWebAppConfiguration {
-}
-```
 
-or add the configuration explicitly
-
-```
-@Configuration
-@Import(com.ofg.infrastructure.web.resttemplate.fluent.ServiceRestClientConfiguration)
-class MyModuleConfiguration {
 }
 ```
