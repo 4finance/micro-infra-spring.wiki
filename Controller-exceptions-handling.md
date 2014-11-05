@@ -45,26 +45,15 @@ repositories {
 }
 
 dependencies {
-    compile 'com.ofg:micro-infra-spring-base:0.4.1'
+    compile 'com.ofg:micro-infra-spring-base:0.5.5-SNAPSHOT'
 }
 ```
 
-and either
-
-component scan over __com.ofg.infrastructure.web.exception__:
+and enable this this feature
 
 ```
 @Configuration
-@ComponentScan("com.ofg.infrastructure.web.exception")
+@EnableExceptionHandler
 class MyWebAppConfiguration {
-}
-```
-
-or add the configuration explicitly
-
-```
-@Configuration
-@Import(com.ofg.infrastructure.web.exception.ControllerExceptionConfiguration)
-class MyModuleConfiguration {
 }
 ```
