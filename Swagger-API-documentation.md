@@ -12,7 +12,7 @@ Swagger consists of two separate parts - __documenting API (backend)__ and __pre
 
 Below you can find an example of some of Swagger's annotations in action.
 
-```
+```java
 package com.ofg.infrastructure.healthcheck
 
 import com.wordnik.swagger.annotations.Api
@@ -58,7 +58,7 @@ dependencies {
 
 and enable this via annotation:
 
-```
+```java
 @Configuration
 @EnableSwaggerDocumentation
 class MyWebAppConfiguration {
