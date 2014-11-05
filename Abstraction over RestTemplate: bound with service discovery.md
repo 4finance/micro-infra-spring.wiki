@@ -58,7 +58,7 @@ HTTP method named packages.
 
 Let's assume that we want to send a request to _http://some.address.com/api/whatever/123_
 
-```
+```java
 serviceRestClient.forExternalService()
                              .post()
                              .onUrl('http://some.address.com/api/whatever/123')
@@ -75,7 +75,7 @@ serviceRestClient.forExternalService()
 Let's assume that we want to send a request to a service 'cola' that has registered itself in Zookeeper at address _http://some.address.com_
 and we want to call it at path _/api/whatever/123_
 
-```
+```java
 serviceRestClient.forService('cola')
                  .post()
                  .onUrl('/api/whatever/123')
@@ -91,7 +91,7 @@ serviceRestClient.forService('cola')
 
 If you want to use only this module just add a dependency:
 
-```
+```groovy
 repositories {
     jcenter()
 }
@@ -103,7 +103,7 @@ dependencies {
 
 and enable this via annotation:
 
-```
+```java
 @Configuration
 @EnableServiceRestClient
 class MyWebAppConfiguration {
