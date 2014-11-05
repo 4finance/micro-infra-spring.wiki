@@ -16,7 +16,7 @@ To deal with all of those approaches we:
 
 If you want to use only this module just add a dependency:
 
-```
+```groovy
 repositories {
     jcenter()
 }
@@ -28,7 +28,7 @@ dependencies {
 
 and enable this feature via annotation:
 
-```
+```java
 @Configuration
 @EnableCorrelationId
 class MyWebAppConfiguration {
