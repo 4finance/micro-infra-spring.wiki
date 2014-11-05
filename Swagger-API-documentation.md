@@ -52,26 +52,15 @@ repositories {
 }
 
 dependencies {
-    compile 'com.ofg:micro-infra-spring-swagger:0.4.1'
+    compile 'com.ofg:micro-infra-spring-swagger:0.5.5-SNAPSHOT'
 }
 ```
 
-and either
-
-component scan over __com.ofg.infrastructure.metrics.publishing__:
+and enable this via annotation:
 
 ```
 @Configuration
-@ComponentScan("com.ofg.infrastructure.web.swagger")
+@EnableSwaggerDocumentation
 class MyWebAppConfiguration {
-}
-```
-
-or add the configuration explicitly
-
-```
-@Configuration
-@Import(com.ofg.infrastructure.web.swagger.SwaggerConfiguration)
-class MyModuleConfiguration {
 }
 ```
