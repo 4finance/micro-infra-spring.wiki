@@ -14,7 +14,7 @@ Example of usage for the following scenario:
    - We have a __MySender__ class that sends an __com.ofg.infrastructure.reactor.event.ReactorEvent__ using Reactor
    - We have a __MySubscriber__ class that subscribes to 'key' channel and executes logic from the annotated method
    
-```java
+```groovy
 @Configuration
 @EnableReactor
 @ComponentScan
