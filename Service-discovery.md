@@ -16,7 +16,7 @@ To put it briefly we are setting up via `@EnableServiceDiscovery`. This annotati
 
 If you want to use only this module just add a dependency:
 
-```
+```groovy
 repositories {
     jcenter()
 }
@@ -28,7 +28,7 @@ dependencies {
 
 and the you have to enable service discovery via annotation:
 
-```
+```java
 @Configuration
 @EnableServiceDiscovery
 class MyWebAppConfiguration {
