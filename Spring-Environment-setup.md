@@ -7,7 +7,7 @@ __EnvironmentSetupVerifier__ is a Spring's _ApplicationListener_ that verifies t
 
 Example setup for Groovy (note that you don't have to register __EnvironmentSetupVerifier__ as a bean):
 
-```
+```java
 @TypeChecked
 @Configuration
 @EnableAutoConfiguration
@@ -27,7 +27,7 @@ class Application {
 
 where __Profiles__ looks like this:
 
-```
+```java
 @TypeChecked
 class Profiles {
     public static final String PRODUCTION = "prod"
@@ -44,7 +44,7 @@ class Profiles {
 
 If you want to use only this module just add a dependency:
 
-```
+```groovy
 repositories {
     jcenter()
 }
