@@ -79,26 +79,16 @@ repositories {
 }
 
 dependencies {
-    compile 'com.ofg:micro-infra-spring-base:0.4.1'
+    compile 'com.ofg:micro-infra-spring-base:0.5.5-SNAPSHOT'
 }
 ```
 
-and either
-
-component scan over __com.ofg.infrastructure.metrics.publishing__:
+and enable this feature via annotation:
 
 ```
 @Configuration
-@ComponentScan("com.ofg.infrastructure.metrics")
+@EnableHealthCheck
 class MyWebAppConfiguration {
-}
-```
 
-or add the configuration explicitly
-
-```
-@Configuration
-@Import(com.ofg.infrastructure.metrics.registry.MetricsConfiguration)
-class MyModuleConfiguration {
 }
 ```
