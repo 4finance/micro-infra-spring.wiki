@@ -61,7 +61,7 @@ class FooConfiguration {
 ```
 @Configuration
 @EnableHealthCheck
-@EnableControllerException
+@EnableExceptionHandler
 class FooConfiguration {
 }
 ```
