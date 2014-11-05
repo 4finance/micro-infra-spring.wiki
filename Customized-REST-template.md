@@ -11,7 +11,7 @@ that gives you:
 
 If you want to use only this module just add a dependency:
 
-```
+```groovy
 repositories {
     jcenter()
 }
