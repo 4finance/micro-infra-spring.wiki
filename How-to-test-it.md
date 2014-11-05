@@ -52,7 +52,7 @@ It's enough to just write your test and extend our base test classes:
 
 Spock with Spring Boot based application:
 
-```
+```java
 package com.ofg.base
 
 import com.ofg.infrastructure.base.MvcWiremockIntegrationSpec
@@ -69,7 +69,7 @@ class AcceptanceSpec extends MvcWiremockIntegrationSpec {
 
 JUnit example of Spring Boot based application:
 
-```
+```java
 package com.ofg.base
 
 import com.ofg.infrastructure.base.MvcWiremockIntegrationSpec
