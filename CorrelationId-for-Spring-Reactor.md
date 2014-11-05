@@ -56,26 +56,15 @@ repositories {
 }
 
 dependencies {
-    compile 'com.ofg:micro-infra-spring-reactor:0.4.1'
+    compile 'com.ofg:micro-infra-spring-reactor:0.5.5-SNAPSHOT'
 }
 ```
 
-and either
-
-component scan over __com.ofg.infrastructure.reactor__:
+and enable this via annotation:
 
 ```java
 @Configuration
-@ComponentScan("com.ofg.infrastructure.reactor")
-class MyWebAppConfiguration {
-}
-```
-
-or add the configuration explicitly
-
-```java
-@Configuration
-@Import(com.ofg.infrastructure.reactor.aspect.ReactorAspectConfiguration)
+@EnableReactorAspect
 class MyModuleConfiguration {
 }
 ```
