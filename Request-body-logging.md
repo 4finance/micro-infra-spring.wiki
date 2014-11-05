@@ -14,7 +14,7 @@ request.payload.logging.maxlength:1000
 
 If you want to use only this module just add a dependency:
 
-```
+```groovy
 repositories {
     jcenter()
 }
@@ -26,7 +26,7 @@ dependencies {
 
 and enable this feature via annotation:
 
-```
+```java
 @Configuration
 @EnableRequestBodyLogging
 class MyWebAppConfiguration {
