@@ -64,7 +64,7 @@ and enable this via annotation:
 
 ```java
 @Configuration
-@EnableReactorAspect
+@EnableCorrelationIdForReactor
 class MyModuleConfiguration {
 }
 ```
