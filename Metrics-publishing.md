@@ -46,7 +46,7 @@ apps.test.pl.twitter-places-analyzer.places.analyzed.probability.high
 
 Below you can find properties with its default values:
  
-```
+```INI
 # Host where Graphite is deployed
 graphite.host=graphite.4finance.net
 
