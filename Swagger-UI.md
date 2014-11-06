@@ -16,7 +16,7 @@ swagger/swagger-config.js
 
 there you can provide custom config for Swagger - for example:
 
-```
+```js
 window.authorizations.add("key", new ApiKeyAuthorization("someHeaderKey", "someHeaderValue", "header"));
 ```
 
