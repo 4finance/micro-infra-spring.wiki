@@ -16,9 +16,9 @@ dependencies {
 
 and enable microservice stack with swagger api documentation.
 
-```java
+```groovy
 @Configuration
-@EnableMicroserviceStack
+@EnableMicroservice
 @EnableSwaggerDocumentation
 class MyWebAppConfiguration {
 }
@@ -40,9 +40,9 @@ dependencies {
 
 and
 
-```java
+```groovy
 @Configuration
-@EnableMicroserviceStack
+@EnableMicroservice
 class MyWebAppConfiguration {
 }
 ```
