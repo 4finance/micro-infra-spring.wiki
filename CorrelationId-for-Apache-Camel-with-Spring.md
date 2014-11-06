@@ -13,7 +13,7 @@ __NOTE!!__
 There are two things required to have this working: configuration enabled (see [Module configuration](#module-configuration-1) below) and Camel route should be defined in `org.apache.camel.builder.RouteBuilder` implementation.
 
 The implementation of the builder is straightforward:
-```
+```groovy
 class MyRouteBuilder extends RouteBuilder {
     @Override
     void configure() throws Exception {
@@ -27,32 +27,21 @@ Now you just need to expose the builder as a Spring bean in configuration of you
 
 If you want to use only this module just add a dependency:
 
-```
+```groovy
 repositories {
     jcenter()
 }
 
 dependencies {
-    compile 'com.ofg:micro-infra-spring-camel:0.4.4'
+    compile 'com.ofg:micro-infra-spring-camel:0.6.0'
 }
 ```
 
-and either
+and enable this via annotation:
 
-component scan over __com.ofg.infrastructure.camel__:
-
-```
+```groovy
 @Configuration
-@ComponentScan("com.ofg.infrastructure.camel")
+@EnableCorrelationIdForCamel
 class MyWebAppConfiguration {
-}
-```
-
-or add the configuration explicitly
-
-```
-@Configuration
-@Import(com.ofg.infrastructure.camel.CorrelationIdOnCamelRouteConfiguration.class)
-class MyModuleConfiguration {
 }
 ```
