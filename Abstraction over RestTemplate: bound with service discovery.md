@@ -22,12 +22,12 @@ Once your __ServiceRestClient__ is created you are ready to send some requests. 
 
 Ok, so we picked either of them and now we can choose which http method we want to call. You can pick either of these:
 
-  - delete
-  - get
-  - head
-  - options
-  - post
-  - put
+  - `delete`
+  - `get`
+  - `head`
+  - `options`
+  - `post`
+  - `put`
     
 #### Request body
 
@@ -58,7 +58,7 @@ HTTP method named packages.
 
 Let's assume that we want to send a request to _http://some.address.com/api/whatever/123_
 
-```java
+```groovy
 serviceRestClient.forExternalService()
                              .post()
                              .onUrl('http://some.address.com/api/whatever/123')
@@ -75,7 +75,7 @@ serviceRestClient.forExternalService()
 Let's assume that we want to send a request to a service 'cola' that has registered itself in Zookeeper at address _http://some.address.com_
 and we want to call it at path _/api/whatever/123_
 
-```java
+```groovy
 serviceRestClient.forService('cola')
                  .post()
                  .onUrl('/api/whatever/123')
