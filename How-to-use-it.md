@@ -34,7 +34,7 @@ repositories {
 }
 
 dependencies {
-    compile 'com.ofg:micro-infra-spring-base:0.5.5-SNAPSHOT'
+    compile 'com.ofg:micro-infra-spring-base:0.6.0'
 }
 ```
 
@@ -51,14 +51,14 @@ class MyWebAppConfiguration {
 
 If you want to just profit only from the selected modules (if that's actually possible) by enabling specific feature.
 
-```java
+```groovy
 @Configuration
 @EnableMetrics
 class FooConfiguration {
 }
 ```
 
-```java
+```groovy
 @Configuration
 @EnableHealthCheck
 @EnableExceptionHandler
