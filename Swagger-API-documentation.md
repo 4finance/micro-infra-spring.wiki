@@ -52,7 +52,7 @@ repositories {
 }
 
 dependencies {
-    compile 'com.ofg:micro-infra-spring-swagger:0.5.5-SNAPSHOT'
+    compile 'com.ofg:micro-infra-spring-swagger:0.6.0'
 }
 ```
 
