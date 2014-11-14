@@ -21,3 +21,8 @@ Here you can find detailed information about the project:
   * Additional
     * [[CorrelationId for Spring Reactor]]
     * [[CorrelationId for Apache Camel with Spring]]
+
+## Help
+
+* [Google group](https://groups.google.com/forum/#!forum/micro-infra-spring)
+* [StackOverflow](http://stackoverflow.com/questions/tagged/micro-infra-spring)
