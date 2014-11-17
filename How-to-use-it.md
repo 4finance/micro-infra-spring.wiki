@@ -13,7 +13,6 @@ dependencies {
     compile 'com.ofg:micro-infra-spring:0.6.0'
 }
 ```
-
 and enable microservice stack with swagger api documentation.
 
 ```groovy
@@ -23,6 +22,17 @@ and enable microservice stack with swagger api documentation.
 class MyWebAppConfiguration {
 }
 ```
+
+In SpringBoot projects __micro-infra-spring__ will work out of the box without any configuration needed.
+
+```groovy
+@Configuration
+@ComponentScan
+@EnableAutoConfiguration
+class MyWebAppConfiguration {
+}
+```
+
 
 ### Without Swagger
 
