@@ -59,6 +59,7 @@ class MyWebAppConfiguration {
 ```
 
 Second step is required only if you are not using [Spring Boot](http://projects.spring.io/spring-boot/). 
+
 Swagger is enabled automatically when annotation `com.wordnik.swagger.annotations.Api` is used. To disable this feature use VM argument:
 
     -Dcom.ofg.infrastructure.swagger.auto=false
@@ -81,3 +82,7 @@ class FooConfiguration {
 class FooConfiguration {
 }
 ```
+
+On [Spring Boot](http://projects.spring.io/spring-boot/) application you need to disable autoconfiuration first:
+
+    -Dcom.ofg.infrastructure.swagger.auto=false, -Dcom.ofg.infrastructure.microservice.auto=false
