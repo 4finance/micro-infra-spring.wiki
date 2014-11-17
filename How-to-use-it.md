@@ -17,8 +17,9 @@ and enable microservice stack with swagger api documentation.
 
 ```groovy
 @Configuration
-@EnableMicroservice
-@EnableSwaggerDocumentation
+@ComponentScan
+@EnableMicroservice            // microservice
+@EnableSwaggerDocumentation    // swagger api documentation
 class MyWebAppConfiguration {
 }
 ```
@@ -28,7 +29,7 @@ In SpringBoot projects __micro-infra-spring__ will work out of the box without a
 ```groovy
 @Configuration
 @ComponentScan
-@EnableAutoConfiguration
+@EnableAutoConfiguration       // spring boot autoconfiguration
 class MyWebAppConfiguration {
 }
 ```
