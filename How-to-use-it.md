@@ -58,7 +58,11 @@ class MyWebAppConfiguration {
 }
 ```
 
-Second step is required only if you are not using [Spring Boot](http://projects.spring.io/spring-boot/). Swagger is enabled automatically when annotation `com.wordnik.swagger.annotations.Api` is used.
+Second step is required only if you are not using [Spring Boot](http://projects.spring.io/spring-boot/). 
+Swagger is enabled automatically when annotation `com.wordnik.swagger.annotations.Api` is used. To disable this feature use VM argument:
+
+    -Dcom.ofg.infrastructure.swagger.auto=false
+
 ##How to use only parts of it?
 
 If you want to just profit only from the selected modules (if that's actually possible) by enabling specific feature.
