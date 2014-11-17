@@ -24,7 +24,7 @@ class MyWebAppConfiguration {
 }
 ```
 
-In [SpringBoot](http://projects.spring.io/spring-boot/) projects __micro-infra-spring__ will work out of the box without any configuration needed.
+In [Spring Boot](http://projects.spring.io/spring-boot/) projects __micro-infra-spring__ will work out of the box without any configuration needed.
 
 ```groovy
 @Configuration
