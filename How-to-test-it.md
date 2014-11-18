@@ -72,7 +72,7 @@ JUnit example of Spring Boot based application:
 ```java
 package com.ofg.base
 
-import com.ofg.infrastructure.base.MvcWiremockIntegrationSpec
+import com.ofg.infrastructure.base.MvcWiremockIntegrationTest
 // Some @EnableAutoConfiguration annotated class
 import com.ofg.microservice.Application
 import org.springframework.test.context.ContextConfiguration
@@ -83,7 +83,7 @@ import org.springframework.boot.test.IntegrationTest
 @RunWith(SpringJUnit4ClassRunner.class)
 @SpringApplicationConfiguration(classes = { Application })
 @IntegrationTest
-class AcceptanceSpec extends MvcWiremockIntegrationSpec {
+class AcceptanceSpec extends MvcWiremockIntegrationTest {
    // Your stuff
 }
 ```
