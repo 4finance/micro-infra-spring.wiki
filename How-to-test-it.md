@@ -83,7 +83,7 @@ import org.springframework.boot.test.IntegrationTest
 @RunWith(SpringJUnit4ClassRunner.class)
 @SpringApplicationConfiguration(classes = { Application })
 @IntegrationTest
-class AcceptanceSpec extends MvcWiremockIntegrationTest {
+class AcceptanceTest extends MvcWiremockIntegrationTest {
    // Your stuff
 }
 ```
