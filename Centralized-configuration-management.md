@@ -15,3 +15,18 @@ This project supports reading configuration from one, globally managed directory
 
 Order is important, in case of duplicated keys last configuration option overrides previous ones. Notice that this setup allows you to share configuration between different realms (e.g. countries). Core configuration is in `service.yaml` while country-specific overrides are placed in `service-pl.yaml`.
 
+# Encrypting confidential properties
+
+If configuration option should be kept in secret, we can still put it in global, public repository. Just encrypt it (see `EncryptorTestUtil`) using symmetric password and prefix with `{cipher}`. The application will automatically decrypt it with provided key.
+
+# Refreshing configuration
+
+When you modify (preferably via centralized git repository) given configuration file, this module will automatically discover it and refresh chosen beans. If your bean wants to take advantage of configuration updates, simply annotate with `@RefreshScope`:
+
+```java
+@Bean
+@RefreshScope
+public MyService myService() { /* ... */ }
+```
+
+This bean will be lazily reloaded (destroyed and created from scratch) when any configuration change is discovered.
