@@ -21,6 +21,7 @@ Here you can find detailed information about the project:
   * Additional
     * [[CorrelationId for Spring Reactor]]
     * [[CorrelationId for Apache Camel with Spring]]
+    * [[Centralized configuration management]]
 
 ## Help
 
