@@ -4,6 +4,8 @@ This module aims to provide the following features to microservices:
 * systematic way of storing secrets like database passwords and external API keys
 * automatic propagation of configuration changes across environments and applications
 
+NB: this module is still *work-in-progress*.
+
 # Central configuration repository
 
 This project supports reading configuration from one, globally managed directory on the file system. This directory, in principle, should contain all configuration in `.properties` or `.yaml` files in hierarchy mirroring microservice name. E.g. for `/com/ofg/service-pl` the following configuration files are scanned:
@@ -30,3 +32,13 @@ public MyService myService() { /* ... */ }
 ```
 
 This bean will be lazily reloaded (destroyed and created from scratch) when any configuration change is discovered.
+
+# Installing
+
+Just add `micro-infra-spring-property` to your CLASSPATH. Also you need to add the following system properties on startup:
+
+    -Dencrypt.key=your_encryption_key
+    -DCONFIG_FOLDER=/home/user/config
+    -Dspring.cloud.config.enabled=false
+
+Where `CONFIG_FOLDER` represents root configuration folder, under which properties for all applications are located (e.g. `/home/user/config/com/ofg/...`).
