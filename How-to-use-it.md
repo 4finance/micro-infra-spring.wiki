@@ -83,7 +83,7 @@ class FooConfiguration {
 }
 ```
 
-On [Spring Boot](http://projects.spring.io/spring-boot/) application you need to disable autoconfiuration first:
+On [Spring Boot](http://projects.spring.io/spring-boot/) application you need to disable autoconfiguration first:
 
     -Dcom.ofg.infrastructure.swagger.auto=false
     -Dcom.ofg.infrastructure.microservice.auto=false
