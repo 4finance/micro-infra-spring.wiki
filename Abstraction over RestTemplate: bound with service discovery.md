@@ -59,15 +59,15 @@ HTTP method named packages.
 Let's assume that we want to send a request to _http://some.address.com/api/whatever/123_
 
 ```groovy
-serviceRestClient.forExternalService()
-                             .post()
-                             .onUrl('http://some.address.com/api/whatever/123')
-                             .body('''{"some":"json"}''')
-                             .withHeaders()
-                                .contentTypeJson()
-                             .andExecuteFor()
-                             .anObject()
-                             .ofType(String)
+serviceRestClient.forExternalService().
+                             post().
+                             onUrl('http://some.address.com/api/whatever/123').
+                             body('''{"some":"json"}''').
+                             withHeaders().
+                                contentTypeJson().
+                             andExecuteFor().
+                             anObject().
+                             ofType(String)
 ```
 
 #### Example of sending to collaborator
@@ -76,15 +76,15 @@ Let's assume that we want to send a request to a service 'cola' that has registe
 and we want to call it at path _/api/whatever/123_
 
 ```groovy
-serviceRestClient.forService('cola')
-                 .post()
-                 .onUrl('/api/whatever/123')
-                 .body('''{"some":"json"}''')
-                 .withHeaders()
-                    .contentTypeJson()
-                 .andExecuteFor()
-                 .anObject()
-                 .ofType(String)
+serviceRestClient.forService('cola').
+                 post().
+                 onUrl('/api/whatever/123').
+                 body('''{"some":"json"}''').
+                 withHeaders().
+                    contentTypeJson().
+                 andExecuteFor().
+                 anObject().
+                 ofType(String)
 ```
 
 ### Module configuration
