@@ -6,6 +6,8 @@ This module aims to provide the following features to microservices:
 
 NB: this module is still *work-in-progress*.
 
+Most of the implementation uses [Spring Cloud](http://projects.spring.io/spring-cloud/spring-cloud.html) project.
+
 # Central configuration repository
 
 This project supports reading configuration from one, globally managed directory on the file system. This directory, in principle, should contain all configuration in `.properties` or `.yaml` files in hierarchy mirroring microservice name. E.g. for `/com/ofg/service-pl` the following configuration files are scanned:
@@ -37,8 +39,13 @@ This bean will be lazily reloaded (destroyed and created from scratch) when any 
 
 Just add `micro-infra-spring-property` to your CLASSPATH. Also you need to add the following system properties on startup:
 
+    -DCONFIG_FOLDER=/home/.../properties
+    -DAPP_ENV=...
     -Dencrypt.key=your_encryption_key
-    -DCONFIG_FOLDER=/home/user/config
     -Dspring.cloud.config.enabled=false
 
-Where `CONFIG_FOLDER` represents root configuration folder, under which properties for all applications are located (e.g. `/home/user/config/com/ofg/...`).
+Where
+* `CONFIG_FOLDER` represents root configuration folder, under which properties for all applications are located (e.g. `/home/user/config/prod/com/ofg/...`)
+* `APP_ENV` defines application environment (e.g. `'prod'`)
+* `encrypt.key` is a symmetric key for decrypting secret properties
+* `spring.cloud.config.enabled` disables built-in Spring Cloud [property resolution](http://projects.spring.io/spring-cloud/spring-cloud.html#customizing-bootstrap-property-sources)
