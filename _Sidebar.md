@@ -18,3 +18,4 @@
   * Additional
     * [[CorrelationId for Spring Reactor]]
     * [[CorrelationId for Apache Camel with Spring]]
+    * [[Centralized configuration management]]
