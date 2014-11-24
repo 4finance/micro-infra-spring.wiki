@@ -44,7 +44,7 @@ decrypt it:
     $ ruby aes.rb -d 68854851c84984d6e188c9615a44e5122db7ec46f34a468a60ff7ca4efde2779 "master password"
     S3cret
 
-and decrupt whole file:
+and decrypt whole file:
 
     $ ruby aes.rb -f micro-app-pl.yaml "master password"
     ...
