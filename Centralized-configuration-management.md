@@ -32,6 +32,12 @@ or in YAML:
     db:
       password: "{cipher}f29ed1c69fa39d4d33c72305a2bf49bf30f2841aa1e9da7e052e3336ce"
 
+## Troubleshooting
+
+>     Could not locate PropertySource: Unable to invoke Cipher due to bad padding
+
+This message on startup is slightly misleading, most likely your `encrypt.key` is incorrect.
+
 # Refreshing configuration
 
 When you modify (preferably via centralized git repository) given configuration file, this module will automatically discover it and refresh chosen beans. If your bean wants to take advantage of configuration updates, simply annotate with `@RefreshScope`:
