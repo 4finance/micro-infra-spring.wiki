@@ -23,6 +23,15 @@ Order is important, in case of duplicated keys last configuration option overrid
 
 If configuration option should be kept in secret, we can still put it in global, public repository. Just encrypt it (see `EncryptorTestUtil`) using symmetric password and prefix with `{cipher}`. The application will automatically decrypt it with provided key.
 
+Encrypted keys in `.properties` file:
+
+    db.password=f29ed1c69fa39d4d33c72305a2bf49bf30f2841aa1e9da7e052e3336ce
+
+or in YAML:
+
+    db:
+      password: "{cipher}f29ed1c69fa39d4d33c72305a2bf49bf30f2841aa1e9da7e052e3336ce"
+
 # Refreshing configuration
 
 When you modify (preferably via centralized git repository) given configuration file, this module will automatically discover it and refresh chosen beans. If your bean wants to take advantage of configuration updates, simply annotate with `@RefreshScope`:
