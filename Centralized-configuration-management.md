@@ -58,3 +58,5 @@ Where
 * `APP_ENV` defines application environment (e.g. `'prod'`)
 * `encrypt.key` is a symmetric key for decrypting secret properties
 * `spring.cloud.config.enabled` disables built-in Spring Cloud [property resolution](http://projects.spring.io/spring-cloud/spring-cloud.html#customizing-bootstrap-property-sources)
+
+All of the above can be either system properties (`-D`) or environment variables. Make sure `encrypt.key` is accessible publicly.
