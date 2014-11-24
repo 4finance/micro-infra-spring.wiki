@@ -21,7 +21,7 @@ Order is important, in case of duplicated keys last configuration option overrid
 
 # Encrypting confidential properties
 
-If configuration option should be kept in secret, we can still put it in global, public repository. Just encrypt it (see `EncryptorTestUtil`) using symmetric password and prefix with `{cipher}`. The application will automatically decrypt it with provided key.
+If configuration option should be kept in secret, we can still put it in global, public repository. Just encrypt it (see `aes.rb`) using symmetric key and prefix with `{cipher}`. The application will automatically decrypt it with provided key.
 
 Encrypted keys in `.properties` file:
 
@@ -31,6 +31,23 @@ or in YAML:
 
     db:
       password: "{cipher}f29ed1c69fa39d4d33c72305a2bf49bf30f2841aa1e9da7e052e3336ce"
+
+## Encrypt/decrypt script
+
+You can use [`aes.rb`](https://github.com/4finance/micro-infra-spring/blob/master/micro-infra-spring-config/src/main/ruby/aes.rb) to encrypt arbitrary text using *master password* (see `encrypt.key`):
+
+    $ ruby aes.rb -e S3cret "master password"
+    {cipher}68854851c84984d6e188c9615a44e5122db7ec46f34a468a60ff7ca4efde2779
+
+decrypt it:
+
+    $ ruby aes.rb -d 68854851c84984d6e188c9615a44e5122db7ec46f34a468a60ff7ca4efde2779 "master password"
+    S3cret
+
+and decrupt whole file:
+
+    $ ruby aes.rb -f micro-app-pl.yaml "master password"
+    ...
 
 ## Troubleshooting
 
