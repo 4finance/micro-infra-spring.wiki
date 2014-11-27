@@ -72,7 +72,7 @@ serviceRestClient.forExternalService().
 
 #### Example of sending to collaborator
 
-Let's assume that we want to send a request to a service 'cola' that has registered itself in Zookeeper at address _http://some.address.com_
+Let's assume that we want to send a request to a service 'cola' (where 'cola' is an alias defined in 'microservice.json') that has registered itself in Zookeeper at address _http://some.address.com_
 and we want to call it at path _/api/whatever/123_
 
 ```groovy
