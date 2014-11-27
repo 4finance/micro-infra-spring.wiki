@@ -60,7 +60,7 @@ and enable this via annotation:
 
 ```java
 @Configuration
-@EnableSwaggerDocumentation
+@EnableMicroserviceDocumentation
 class MyWebAppConfiguration {
 }
 ```
