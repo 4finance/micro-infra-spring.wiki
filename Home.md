@@ -3,6 +3,7 @@
 Here you can find detailed information about the project:
 * [[How to use it]]
 * [[How to test it]]
+* [[Project dependencies on com.ofg artifacts]]
 * Modules:
   * Base
     * [[Service discovery]]
