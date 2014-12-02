@@ -12,6 +12,7 @@
     * [[Request body logging]]
     * [[Customized REST template]]
     * [[Abstraction over RestTemplate: bound with service discovery]]
+    * [[JSON processing features with Jackson configuration]]
   * Swagger
     * [[Swagger API documentation]]
     * [[Swagger UI]]
