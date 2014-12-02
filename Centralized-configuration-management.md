@@ -67,6 +67,10 @@ public MyService myService() { /* ... */ }
 
 This bean will be lazily reloaded (destroyed and created from scratch) when any configuration change is discovered.
 
+## Refreshing on Mac OS
+
+Native file system polling implementation used in JDK on Mac OS in some cases needs [10+ seconds](#119) to detect a change done in observed directory.
+
 # Installing
 
 Just add `micro-infra-spring-property` to your CLASSPATH. Also you need to add the following system properties on startup:
