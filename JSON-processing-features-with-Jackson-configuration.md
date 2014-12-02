@@ -1,0 +1,5 @@
+[Jackson library](https://github.com/FasterXML/jackson) used in this project provides the parser and the generator of data in JSON format. It offers couple of features to tune up the behaviour of both of them. This possibility is exposed through the following parameters:
+* JSON parser features are provided by `json.jackson.parser.on` and `json.jackson.parser.off` where the first one contains list of settings to be enabled and the latter one settings to be disabled in the runtime. For available values check [JsonParser.Feature javadoc] (http://fasterxml.github.io/jackson-core/javadoc/2.4/com/fasterxml/jackson/core/JsonParser.Feature.html).
+* JSON generator features are provided by `json.jackson.generator.on` and `json.jackson.generator.off` where the first one contains list of settings to be enabled and the latter one settings to be disabled in the runtime. For available values check [JsonGenerator.Feature javadoc] (http://fasterxml.github.io/jackson-core/javadoc/2.4/com/fasterxml/jackson/core/JsonGenerator.Feature.html).
+
+Lists of parser/generator features are comma separated.
