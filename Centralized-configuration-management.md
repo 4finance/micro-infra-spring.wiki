@@ -10,7 +10,17 @@ Most of the implementation uses [Spring Cloud](http://projects.spring.io/spring-
 
 # Central configuration repository
 
-This project supports reading configuration from one, globally managed directory on the file system. This directory, in principle, should contain all configuration in `.properties` or `.yaml` files in hierarchy mirroring microservice name. E.g. for `/com/ofg/service-pl` the following configuration files are scanned:
+This project supports reading configuration from one, globally managed directory on the file system. This directory, in principle, should contain all configuration in `.properties` or `.yaml` files in hierarchy mirroring microservice name. Let's take a look at the example of `/com/ofg/service-pl` service. The `/com/ofg/service-pl` path is the path that is present in the `microservice.json` file in the `this` section concatenated with the `realm`.
+
+```
+{
+    "pl": {
+        "this": "com/ofg/service"
+    }
+}
+```
+
+For the aforementioned setup the following configuration files are scanned:
 
 * `/com/ofg/service.properties`
 * `/com/ofg/service.yaml`
