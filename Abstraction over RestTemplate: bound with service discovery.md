@@ -1,7 +1,7 @@
 ### Description
 
 You want to send requests to your collaborators. That's good! But do you want to take care of service discovery and request building
- manually from scratch? Of course not! That's why we provide a __ServiceRestClient__ that will take care of everything for you and
+ manually from scratch? Of course not! That's why we provide a [`ServiceRestClient`](https://github.com/4finance/micro-infra-spring/blob/master/micro-infra-spring-base/src/main/groovy/com/ofg/infrastructure/web/resttemplate/fluent/ServiceRestClient.groovy) that will take care of everything for you and
  gives you a fluent interface to achieve that.
  
 ### What does it consist of?
