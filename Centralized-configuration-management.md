@@ -27,6 +27,8 @@ For the aforementioned setup the following configuration files are scanned:
 * `/com/ofg/service-pl.properties`
 * `/com/ofg/service-pl.yaml`
 
+The base directory takes `CONFIG_FOLDER` (e.g. `/home/user/properties`) and `APP_ENV` (e.g. `prod`) system properties/environment variables into account, for example. `/home/user/properties/prod/com/ofg/`...
+
 Order is important, in case of duplicated keys last configuration option overrides previous ones. Notice that this setup allows you to share configuration between different realms (e.g. countries). Core configuration is in `service.yaml` while country-specific overrides are placed in `service-pl.yaml`.
 
 # Encrypting confidential properties
