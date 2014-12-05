@@ -87,7 +87,7 @@ and enable this feature via annotation:
 
 ```java
 @Configuration
-@EnableHealthCheck
+@EnableMetrics
 class MyWebAppConfiguration {
 
 }
