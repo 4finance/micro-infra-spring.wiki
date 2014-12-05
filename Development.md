@@ -6,4 +6,6 @@ Make your JDK has Java JCE installed: [for Java 7](http://www.oracle.com/technet
 
 Alternatively you can use [OpenJDK](http://openjdk.java.net/).
 
-It is also possible to disable all decryption related test with `-DdisableDecryptionTests=true`.
+It is possible to disable all decryption related tests with `-DdisableDecryptionTests=true`.
+
+Note. On systems with not compliant JDK only one test will fails to indicate the problem and explain possible solutions. To see all failing decryption related tests set `-DdisableDecryptionTests=false`.
