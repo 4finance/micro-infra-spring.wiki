@@ -18,8 +18,8 @@ and enable microservice stack with swagger api documentation.
 ```groovy
 @Configuration
 @ComponentScan
-@EnableMicroservice            // microservice
-@EnableSwaggerDocumentation    // swagger api documentation
+@EnableMicroservice              // microservice
+@EnableMicroserviceDocumentation // swagger api documentation
 class MyWebAppConfiguration {
 }
 ```
