@@ -62,7 +62,7 @@ Second step is required only if you are not using [Spring Boot](http://projects.
 
 Swagger is enabled automatically when annotation `com.wordnik.swagger.annotations.Api` is used. To disable this feature use VM argument:
 
-    -Dcom.ofg.infrastructure.swagger.auto=false
+    -Dcom.ofg.infra.microservice.documentation.auto=false
 
 ##How to use only parts of it?
 
