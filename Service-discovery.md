@@ -92,6 +92,6 @@ Every microservice exposes endpoints showing currently running services and thei
 
 3. `/collaborators/view.html` is a simple JavaScript view of data returned from `collaborators/all`:
 
-    ![Graph image](http://oi57.tinypic.com/5ajgqr.jpg)
+    [[images/collaborators.png]]
 
     Red arrow means that connectivity between given two services is broken. Red circle represents unresponsive service (even `/ping` doesn't respond). Notice that it's possible to have working (*green*) microservice but some connections to it broken. The opposite would be quite unusual.
