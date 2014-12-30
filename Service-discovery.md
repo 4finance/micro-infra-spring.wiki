@@ -39,59 +39,65 @@ class MyWebAppConfiguration {
 
 Every microservice exposes endpoints showing currently running services and their connectivity.
 
-1. `/collaborators` returns all addresses of all instances of my collaborators:
+#### `/collaborators`
 
-    ```json
-    curl -qs localhost:8095/collaborators | python -mjson.tool
-    {
-        "com/ofg/twitter-places-collerator": {
-            "http://127.0.1.1:8096": "DOWN",
-            "http://127.0.1.1:8097": "UP"
+`/collaborators` returns all addresses of all instances of my collaborators:
+
+```json
+curl -qs localhost:8095/collaborators | python -mjson.tool
+{
+    "com/ofg/twitter-places-collerator": {
+        "http://127.0.1.1:8096": "DOWN",
+        "http://127.0.1.1:8097": "UP"
+    }
+}
+```
+
+#### `/collaborators/all`
+
+`/collaborators/all` endpoint aggregates `/collaborator` responses from all instances of all microservices in the system:
+
+```json
+curl -qs localhost:8095/collaborators/all | python -mjson.tool
+{
+    "com/ofg/twitter-places-analyzer": {
+        "http://127.0.1.1:8095": {
+            "collaborators": {
+                "com/ofg/twitter-places-collerator": {
+                    "http://127.0.1.1:8096": "DOWN",
+                    "http://127.0.1.1:8097": "UP"
+                }
+            },
+            "status": "UP"
+        }
+    },
+    "com/ofg/twitter-places-collerator": {
+        "http://127.0.1.1:8096": {
+            "collaborators": {},
+            "status": "DOWN"
+        },
+        "http://127.0.1.1:8097": {
+            "collaborators": {},
+            "status": "UP"
+        }
+    },
+    "com/ofg/social-engine": {
+        "http://127.0.1.1:8098": {
+            "collaborators": {
+                "com/ofg/twitter-places-analyzer": {
+                    "http://127.0.1.1:8095": "UP"
+                }
+            },
+            "status": "UP"
         }
     }
-    ```
+}
+```
 
-2. `/collaborators/all` endpoint aggregates `/collaborator` responses from all instances of all microservices in the system:
+#### `/collaborators/view.html`
 
-    ```json
-	curl -qs localhost:8095/collaborators/all | python -mjson.tool
-	{
-	    "com/ofg/twitter-places-analyzer": {
-	        "http://127.0.1.1:8095": {
-	            "collaborators": {
-	                "com/ofg/twitter-places-collerator": {
-	                    "http://127.0.1.1:8096": "DOWN",
-	                    "http://127.0.1.1:8097": "UP"
-	                }
-	            },
-	            "status": "UP"
-	        }
-	    },
-	    "com/ofg/twitter-places-collerator": {
-	        "http://127.0.1.1:8096": {
-	            "collaborators": {},
-	            "status": "DOWN"
-	        },
-	        "http://127.0.1.1:8097": {
-	            "collaborators": {},
-	            "status": "UP"
-	        }
-	    },
-	    "com/ofg/social-engine": {
-	        "http://127.0.1.1:8098": {
-	            "collaborators": {
-	                "com/ofg/twitter-places-analyzer": {
-	                    "http://127.0.1.1:8095": "UP"
-	                }
-	            },
-	            "status": "UP"
-	        }
-	    }
-	}
-    ```
+`/collaborators/view.html` is a simple JavaScript view of data returned from `collaborators/all`:
 
-3. `/collaborators/view.html` is a simple JavaScript view of data returned from `collaborators/all`:
+[[images/collaborators.png]]
 
-    [[images/collaborators.png]]
-
-    Red arrow means that connectivity between given two services is broken. Red circle represents unresponsive service (even `/ping` doesn't respond). Notice that it's possible to have working (*green*) microservice but some connections to it broken. The opposite would be quite unusual.
+Red arrow means that connectivity between given two services is broken. Red circle represents unresponsive service (even `/ping` doesn't respond). Notice that it's possible to have working (*green*) microservice but some connections to it broken. The opposite would be quite unusual.
