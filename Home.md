@@ -23,7 +23,6 @@ Here you can find detailed information about the project:
   * Additional
     * [[CorrelationId for Spring Reactor]]
     * [[CorrelationId for Apache Camel with Spring]]
-    * [[CorrelationId for Hystrix]]
     * [[Centralized configuration management]]
 * [[Development]]
 ## Help
