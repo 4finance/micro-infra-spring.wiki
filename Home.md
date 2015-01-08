@@ -24,6 +24,7 @@ Here you can find detailed information about the project:
     * [[CorrelationId for Spring Reactor]]
     * [[CorrelationId for Apache Camel with Spring]]
     * [[Centralized configuration management]]
+    * [[Stub runner]]
 * [[Development]]
 ## Help
 
