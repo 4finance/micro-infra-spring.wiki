@@ -10,7 +10,7 @@ As a Spring bean we are providing beans (including __MetricRegistry__ that is re
  (root-name).(environment).(country).(application-name).(metric-name)
 ```
 
-It is possible to switch off metrics publishing to Graphite using `graphite.publishing.enabled` parameter. It accepts following values: **on | true | yes** to enable publishing and **off | false | no** to disable it.
+It is possible to switch off metrics publishing to Graphite using configuration parameter `graphite.publishing.enabled`. It accepts following values: **on | true | yes** to enable publishing and **off | false | no** to disable it.
 
 ### Example of usage
 
