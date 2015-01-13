@@ -33,7 +33,7 @@ repositories {
 }
 
 dependencies {
-    compile 'com.ofg:micro-infra-spring-base:0.6.0'
+    compile 'com.ofg:micro-infra-hystrix:0.8.2'
 }
 ```
 
