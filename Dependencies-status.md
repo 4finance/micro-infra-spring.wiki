@@ -12,9 +12,9 @@ micro-infra-spring-reactor - [![Dependency Status](https://www.versioneye.com/ja
 
 micro-infra-spring-test - [![Dependency Status](https://www.versioneye.com/java/com.ofg:micro-infra-spring-test/badge.svg)](https://www.versioneye.com/java/com.ofg:micro-infra-spring-test/) [![Reference Status](https://www.versioneye.com/java/com.ofg:micro-infra-spring-test/reference_badge.svg?style=flat)](https://www.versioneye.com/java/com.ofg:micro-infra-spring-test/references)
 
-micro-infra-spring-camel - [![Dependency Status](https://www.versioneye.com/java/com.ofg:micro-infra-spring-camel/badge.svg)](https://www.versioneye.com/java/com.ofg:micro-infra-spring-camel/) [![Reference Status](https://www.versioneye.com/java/com.ofg:micro-infra-spring-camel/reference_badge.svg?style=flat)](https://www.versioneye.com/java/com.ofg:micro-infra-spring-camel/references)
+micro-infra-camel - [![Dependency Status](https://www.versioneye.com/java/com.ofg:micro-infra-camel/badge.svg)](https://www.versioneye.com/java/com.ofg:micro-infra-camel/) [![Reference Status](https://www.versioneye.com/java/com.ofg:micro-infra-camel/reference_badge.svg?style=flat)](https://www.versioneye.com/java/com.ofg:micro-infra-camel/references)
 
-micro-infra-spring-hystrix - [![Dependency Status](https://www.versioneye.com/java/com.ofg:micro-infra-spring-hystrix/badge.svg)](https://www.versioneye.com/java/com.ofg:micro-infra-spring-hystrix/) [![Reference Status](https://www.versioneye.com/java/com.ofg:micro-infra-spring-hystrix/reference_badge.svg?style=flat)](https://www.versioneye.com/java/com.ofg:micro-infra-spring-hystrix/references)
+micro-infra-hystrix - [![Dependency Status](https://www.versioneye.com/java/com.ofg:micro-infra-hystrix/badge.svg)](https://www.versioneye.com/java/com.ofg:micro-infra-hystrix/) [![Reference Status](https://www.versioneye.com/java/com.ofg:micro-infra-hystrix/reference_badge.svg?style=flat)](https://www.versioneye.com/java/com.ofg:micro-infra-hystrix/references)
 
 micro-deps - [![Dependency Status](https://www.versioneye.com/java/com.ofg:micro-deps/badge.svg)](https://www.versioneye.com/java/com.ofg:micro-deps/) [![Reference Status](https://www.versioneye.com/java/com.ofg:micro-deps/reference_badge.svg?style=flat)](https://www.versioneye.com/java/com.ofg:micro-deps/references)
 
