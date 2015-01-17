@@ -26,7 +26,7 @@ Here you can find detailed information about the project:
     * [[Centralized configuration management]]
     * [[Stub runner]]
 * [[Development]]
-* [[Dependencies-status]]
+* [[Dependencies status]]
 
 ## Help
 
