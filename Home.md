@@ -27,6 +27,7 @@ Here you can find detailed information about the project:
     * [[Stub runner]]
 * [[Development]]
 * [[Dependencies status]]
+* [[Testimonials]]
 
 ## Help
 
