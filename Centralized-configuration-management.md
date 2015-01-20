@@ -4,8 +4,6 @@ This module aims to provide the following features to microservices:
 * systematic way of storing secrets like database passwords and external API keys
 * automatic propagation of configuration changes across environments and applications
 
-NB: this module is still *work-in-progress*.
-
 Most of the implementation uses [Spring Cloud](http://projects.spring.io/spring-cloud/spring-cloud.html) project.
 
 # Central configuration repository
@@ -103,3 +101,13 @@ All of the above can be either system properties (`-D`) or environment variables
 ## Different configuration file name
 
 In some specific cases (e.g. integration tests) it could be required to read configuration from different file. It can be achieved by setting `microservice.config.file` system property, e.g.: `-Dmicroservice.config.file=classpath:microservice2.json`.
+
+# Disabling
+
+If you don't want to use this functionality, simply exclude `micro-infra-spring-config` from CLASSPATH:
+
+```groovy
+compile ("com.ofg:micro-infra-spring-boot-starter:$microInfraSpringVersion") {
+    exclude module: 'micro-infra-spring-config'
+}
+```
