@@ -28,6 +28,7 @@ Here you can find detailed information about the project:
 * [[Development]]
 * [[Dependencies status]]
 * [[Testimonials]]
+* [[Configuration]]
 
 ## Help
 
