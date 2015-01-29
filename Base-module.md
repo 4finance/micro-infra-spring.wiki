@@ -19,7 +19,7 @@
 
 ### Description
 
-This project reuses the beans and configurations set up in the [micro-deps-spring-config](https://github.com/4finance/micro-deps-spring-config) project. Please check the documentation of that project to receive more in depth information about its content.
+This project reuses the beans and configurations set up in the [micro-deps-spring-config](https://github.com/4finance/micro-infra-spring/blob/master/micro-deps/README.md) project. Please check the documentation of that project to receive more in depth information about its content.
 
 To put it briefly we are setting up via __ServiceDiscoveryConfiguration__ that imports __ServiceResolverConfiguration__ configurations and beans that provide (names in brackets are names of classes)
 
@@ -528,7 +528,7 @@ You want to send requests to your collaborators. That's good! But do you want to
 The entry point to the abstraction is __ServiceRestClient__. It takes two parameters to its constructor 
 
   - [__RestOperations__](http://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/web/client/RestOperations.html) implementation (for example [__RestTemplate__](http://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/web/client/RestTemplate.html))
-  - __ServiceResolver__ which is responsible for find an address entry in Zookeeper for given collaborator. Please check [4finance's micro-deps](https://github.com/4finance/micro-deps) project for more information
+  - __ServiceResolver__ which is responsible for find an address entry in Zookeeper for given collaborator. Please check [4finance's micro-deps](https://github.com/4finance/micro-infra-spring/blob/master/micro-deps/README.md) project for more information
 
 Once your __ServiceRestClient__ is created you are ready to send some requests. You have one of two methods to start with
 

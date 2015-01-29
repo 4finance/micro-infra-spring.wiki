@@ -11,7 +11,7 @@ You want to send requests to your collaborators. That's good! But do you want to
 The entry point to the abstraction is __ServiceRestClient__. It takes two parameters to its constructor 
 
   - [__RestOperations__](http://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/web/client/RestOperations.html) implementation (for example [__RestTemplate__](http://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/web/client/RestTemplate.html))
-  - __ServiceResolver__ which is responsible for find an address entry in Zookeeper for given collaborator. Please check [4finance's micro-deps](https://github.com/4finance/micro-deps) project for more information
+  - __ServiceResolver__ which is responsible for find an address entry in Zookeeper for given collaborator. Please check [4finance's micro-deps](https://github.com/4finance/micro-infra-spring/blob/master/micro-deps/micro-deps/README.md) project for more information
 
 Once your __ServiceRestClient__ is created you are ready to send some requests. You have one of two methods to start with
 
