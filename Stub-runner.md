@@ -1,6 +1,6 @@
 # Description
 
-*Stub Runner Spring* is a Spring configuration of the [Stub Runner project](https://github.com/4finance/stub-runner). It also is a part of the [Micro Deps Spring Config project](https://github.com/4finance/micro-deps-spring-config). 
+*Stub Runner Spring* is a Spring configuration of the [Stub Runner project](https://github.com/4finance/micro-infra-spring/blob/master/stub-runner/stub-runner/README.md). It also is a part of the [Micro Deps Spring Config project](https://github.com/4finance/micro-infra-spring/blob/master/micro-deps/README.md).
 
 This is the 4finance implementation of the [Consumer Driven Contracts](http://martinfowler.com/articles/consumerDrivenContracts.html).
 
