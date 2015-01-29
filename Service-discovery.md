@@ -12,6 +12,8 @@ To put it briefly we are setting up via `@EnableServiceDiscovery`. This annotati
 - Parsing of microservice configuration - defaults to classpath resource _microservice.json_ (__ServiceConfigurationResolver__)
 - Service resolution (__ServiceResolver__)
 
+Read more about [dependencies configuration](https://github.com/4finance/micro-infra-spring/blob/master/micro-deps/README.md).
+
 ### Module configuration
 
 If you want to use only this module just add a dependency:
