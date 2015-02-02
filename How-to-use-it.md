@@ -1,3 +1,7 @@
+## Quick start
+
+Just clone [`boot-microservice`](https://github.com/4finance/boot-microservice) sample project and look around.
+
 ## How to use all of the core parts of the system?
 
 ### With Swagger
