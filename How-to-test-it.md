@@ -9,6 +9,10 @@ The idea of the libraries that we create is simplicity. We want you to do the mi
 
 It provides base classes that you can extend both for your JUnit and Spock tests. It sets up basic Spring stuff with proper profiles (we assume that when doing integration tests we use the 'test' profile) and configurations with WireMock as a bean. It also gives you an easy way to stub interactions of that WireMock instance.
 
+In case you'd like to verify interactions with your collaborators you can use one of the base classes:
+`MvcWiremockIntegrationSpec` for tests in Spock and `MvcWiremockIntegrationTest` for tests in JUnit. Using `stubOf(collaboratorName)` it is possible to retrieve a stub of collaborator with provided name. Names have to be the same as provided in microservice configuration otherwise an exception is thrown.
+With stub in a hand you can verify what interactions took place in your tests using `verifyThat()` methods. Check 4th step in Examples section below.
+
 # Consumer Driven Contracts
 
 First thing to remember is that *micro-infra-spring* follows the [Consumer Driven Contracts approach](http://martinfowler.com/articles/consumerDrivenContracts.html). Meaning that it will search for stubs in the provided repository (for more information on the properties check out [Stub Runner Spring wiki](https://github.com/4finance/micro-infra-spring/wiki/Stub-runner). 
@@ -17,7 +21,7 @@ Scared already? Don't be! It's all totally transparent for you! Just provide a c
 
 # Examples
 
-It takes 3 simple steps to make your life better:
+It takes 4 simple steps to make your life better:
 
 ## 1. Add dependencies
 
@@ -31,7 +35,7 @@ testCompile 'com.ofg:micro-infra-spring-test:0.8.6'
 
 Of course you need to have your microservice descriptor present on the classpath (e.g. *microservice.json*).
 
-# 2. Set up properties
+## 2. Set up properties
 
 Set up properties that will define where your stub definitions lay in a JAR containing repository (e.g. Nexus):
 
@@ -46,7 +50,7 @@ stubrunner.stubs.group=com.ofg
 stubrunner.stubs.module=stub-definitions
 ```
 
-# 3. Write your tests - enjoy!
+## 3. Write your tests - enjoy!
 
 It's enough to just write your test and extend our base test classes:
 
@@ -85,5 +89,20 @@ import org.springframework.boot.test.IntegrationTest
 @IntegrationTest
 class AcceptanceTest extends MvcWiremockIntegrationTest {
    // Your stuff
+}
+```
+
+## 4. Stubs verification
+
+```java
+@Test
+private void should_test_behaviour_of_my_service() {
+   ...
+
+   stubOf("my/ping/collaborator").verifyThat(expectedRequest())
+}
+
+private RequestPatternBuilder expectedRequest() {
+   return ...
 }
 ```
