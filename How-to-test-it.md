@@ -24,9 +24,9 @@ It takes 3 simple steps to make your life better:
 Add micro-infra-spring to your classpath with micro-infra-spring-test module too:
 
 ```
-compile 'com.ofg:micro-infra-spring:0.7.0'
+compile 'com.ofg:micro-infra-spring:0.8.6'
 
-testCompile 'com.ofg:micro-infra-spring-test:0.7.0'
+testCompile 'com.ofg:micro-infra-spring-test:0.8.6'
 ```
 
 Of course you need to have your microservice descriptor present on the classpath (e.g. *microservice.json*).
