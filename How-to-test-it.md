@@ -17,7 +17,7 @@ Scared already? Don't be! It's all totally transparent for you! Just provide a c
 
 # Examples
 
-I takes 3 simple steps to make your life better:
+It takes 3 simple steps to make your life better:
 
 ## 1. Add dependencies
 
