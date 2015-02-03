@@ -7,7 +7,7 @@ If your application starts using our libs then for sure you will ask a question 
 
 The idea of the libraries that we create is simplicity. We want you to do the minimal work possible. That's why we provide micro-infra-spring-test module that relies on [micro-deps-spring-test-config module](https://github.com/4finance/micro-deps-spring-config#micro-deps-spring-test-config) which is part of the [micro-deps-spring-config](https://github.com/4finance/micro-infra-spring/blob/master/micro-deps/README.md) project.
 
-It provides base classes that you can extend both for you JUnit and Spock tests. It sets up basic Spring stuff with proper profiles (we assume that when doing integration tests we use the 'test' profile) and configurations with Wiremock as a bean. It also gives you an easy way to stub interactions of that Wiremock instance.
+It provides base classes that you can extend both for your JUnit and Spock tests. It sets up basic Spring stuff with proper profiles (we assume that when doing integration tests we use the 'test' profile) and configurations with Wiremock as a bean. It also gives you an easy way to stub interactions of that Wiremock instance.
 
 # Consumer Driven Contracts
 
