@@ -4,6 +4,7 @@ Library can be configured in multiple ways, compatible with Spring Boot, i.e. yo
 | --------------- | ------------- | ------------- | 
 | graphite.format | Protocol/format used when publishing to Graphite, available options: `UDP`, `TCP`, `PICKLE` | `TCP` |
 | graphite.port | Graphite listening port, used for publishing metrics | 2003 |
+| graphite.publishing.enabled | Allows disabling metric publishing to Graphite altogether | true |
 | graphite.publishing.interval | Interval (in milliseconds) when metrics are published | 15000 |
 | hystrix.stream-servlet.path | Path to streaming servlet, publish Hystrix statistics | /health/hystrix.stream |
 | metrics.path.app | Application name, as used in Graphite to construct metric path | service-name |
