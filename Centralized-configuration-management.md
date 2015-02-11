@@ -22,8 +22,8 @@ For the aforementioned setup the following configuration files are scanned:
 
 * `/com/ofg/service.properties`
 * `/com/ofg/service.yaml`
-* `/com/ofg/service-pl.properties`
-* `/com/ofg/service-pl.yaml`
+* `/com/ofg/pl/service-pl.properties`
+* `/com/ofg/pl/service-pl.yaml`
 
 The base directory takes `CONFIG_FOLDER` (e.g. `/home/user/properties`) and `APP_ENV` (e.g. `prod`) system properties/environment variables into account, for example. `/home/user/properties/prod/com/ofg/`...
 
