@@ -28,8 +28,9 @@ Library can be configured in multiple ways, compatible with Spring Boot, i.e. yo
 | rest.client.readTimeout | Timeout (in milliseconds) to wait for response, negative means no timeout | -1 |
 | rest.correlationId.skipPattern | Triggering some requests (e.g. static resources) should not generate new correlation ID | `\/api-docs.*|\/autoconfig|\/configprops|\/dump|\/info|\/metrics.*|\/mappings|\/trace|\/swagger.*|.*\.png|.*\.css|.*\.js|.*\.html` |
 | retry.threads | How many threads to use when asynchronously retrying REST calls | 10 |
-| service.resolver.connection.retry.times | How many times (by default, if retry enabled) to retry every REST client call.  | 5 |
-| service.resolver.connection.retry.wait | Timeout (in milliseconds) waiting for service resolver (ZooKeeper) connection | 1000 |
+| service.resolver.connection.retry.baseSleepMs | Initial amount of milliseconds to wait between retries | 50 |
+| service.resolver.connection.retry.maxRetries | Max number of retries | 20 |
+| service.resolver.connection.retry.maxSleepMs | Max amount of milliseconds to wait between retries | 500 |
 | service.resolver.url | Address to ZooKeeper, where microservice will be registered | localhost:2181 |
 | stubrunner.port.range.max | Maximum port number where library will register stubs for each microservice, one port per stub | 15000 |
 | stubrunner.port.range.min | Minimum port number, see above | 10000 |
