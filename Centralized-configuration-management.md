@@ -18,14 +18,18 @@ This project supports reading configuration from one, globally managed directory
 }
 ```
 
+The base directory takes `CONFIG_FOLDER` (e.g. `/home/user/properties`) and `APP_ENV` (e.g. `prod`) system properties/environment variables into account, for example. `/home/user/properties/prod/com/ofg/`...
+
+Configuration files from `common` directory can be shared across all envirenments.
+
 For the aforementioned setup the following configuration files are scanned:
 
-* `/com/ofg/service.properties`
-* `/com/ofg/service.yaml`
-* `/com/ofg/pl/service-pl.properties`
-* `/com/ofg/pl/service-pl.yaml`
-
-The base directory takes `CONFIG_FOLDER` (e.g. `/home/user/properties`) and `APP_ENV` (e.g. `prod`) system properties/environment variables into account, for example. `/home/user/properties/prod/com/ofg/`...
+* `/home/user/properties/common/com/ofg/service.properties`
+* `/home/user/properties/common/com/ofg/service.yaml`
+* `/home/user/properties/prod/com/ofg/service.properties`
+* `/home/user/properties/prod/com/ofg/service.yaml`
+* `/home/user/properties/prod/com/ofg/pl/service-pl.properties`
+* `/home/user/properties/prod/com/ofg/pl/service-pl.yaml`
 
 Order is important, in case of duplicated keys last configuration option overrides previous ones. Notice that this setup allows you to share configuration between different realms (e.g. countries). Core configuration is in `service.yaml` while country-specific overrides are placed in `service-pl.yaml`.
 
