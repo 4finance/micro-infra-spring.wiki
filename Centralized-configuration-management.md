@@ -28,6 +28,8 @@ For the aforementioned setup the following configuration files are scanned:
 * `/home/user/properties/common/com/ofg/service.yaml`
 * `/home/user/properties/prod/com/ofg/service.properties`
 * `/home/user/properties/prod/com/ofg/service.yaml`
+* `/home/user/properties/common/com/ofg/pl/service-pl.properties`
+* `/home/user/properties/common/com/ofg/pl/service-pl.yaml`
 * `/home/user/properties/prod/com/ofg/pl/service-pl.properties`
 * `/home/user/properties/prod/com/ofg/pl/service-pl.yaml`
 
