@@ -9,3 +9,9 @@ Alternatively you can use [OpenJDK](http://openjdk.java.net/).
 It is possible to disable all decryption related tests with `-DdisableDecryptionTests=true`.
 
 Note. On systems with not compliant JDK only one test will fails to indicate the problem and explain possible solutions. To see all failing decryption related tests set `-DdisableDecryptionTests=false`.
+
+> Why running tests in Idea fails with `Exception in thread "org.spockframework.runtime.RunContext.stop()" java.lang.AbstractMethodError`?
+
+### Workaround
+
+Locally change Spock dependencies for in build.gradle for micro-deps-spring-test-config from `"org.spockframework:spock-core:$spock07Version"` to `"org.spockframework:spock-core"`.
