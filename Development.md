@@ -12,6 +12,20 @@ Note. On systems with not compliant JDK only one test will fails to indicate the
 
 > Why running tests in Idea fails with `Exception in thread "org.spockframework.runtime.RunContext.stop()" java.lang.AbstractMethodError`?
 
-### Workaround
+**Workaround**. Locally change Spock dependencies for in build.gradle for micro-deps-spring-test-config from `"org.spockframework:spock-core:$spock07Version"` to `"org.spockframework:spock-core"`.
 
-Locally change Spock dependencies for in build.gradle for micro-deps-spring-test-config from `"org.spockframework:spock-core:$spock07Version"` to `"org.spockframework:spock-core"`.
+> How can I install SNAPSHOT version to local repository to test with other project (e.g. boot-microservice)?
+
+Gradle build uses `maven-publish` plugin. To install current version into local Maven repository use:
+
+    ./gradlew  publishToMavenLocal
+
+To get know which version will be installed use:
+
+    ./gradlew currentVersion
+
+or in short:
+
+    ./gradlew cV
+
+**Note**. Due to [issue #14](https://github.com/4finance/stub-runner/issues/14) in Axion to not override downloaded release version you should always have local commit before installing the SNAPSHOT version (uncommitted local changes do not count).
