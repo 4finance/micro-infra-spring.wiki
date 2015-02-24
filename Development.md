@@ -1,4 +1,8 @@
-# Troubleshooting
+## Tips and tricks
+
+ - build project with `--parallel --configure-on-demand` - on multi-core machine it can decrease the build time by 20%+
+
+## Troubleshooting
 
 > When running tests I get `java.security.InvalidKeyException: No installed provider supports this key: javax.crypto.spec.SecretKeySpec`
 
@@ -12,7 +16,9 @@ Note. On systems with not compliant JDK only one test will fails to indicate the
 
 > Why running tests in Idea fails with `Exception in thread "org.spockframework.runtime.RunContext.stop()" java.lang.AbstractMethodError`?
 
-**Workaround**. Locally change Spock dependencies for in build.gradle for micro-deps-spring-test-config from `"org.spockframework:spock-core:$spock07Version"` to `"org.spockframework:spock-core"`.
+~~**Workaround**. Locally change Spock dependencies for in build.gradle for micro-deps-spring-test-config from `"org.spockframework:spock-core:$spock07Version"` to `"org.spockframework:spock-core"`.~~
+
+There should not be any problem with running tests from Idea anymore.
 
 > How can I install SNAPSHOT version to local repository to test with other project (e.g. boot-microservice)?
 
