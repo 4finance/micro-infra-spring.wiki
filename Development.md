@@ -1,6 +1,6 @@
 ## Tips and tricks
 
- - build project with `--parallel --configure-on-demand` - on multi-core machine it can decrease the build time by 20%+
+ - build project with `--parallel --configure-on-demand` - on multi-core machines it can decrease the build time by 20%+
 
 ## Troubleshooting
 
