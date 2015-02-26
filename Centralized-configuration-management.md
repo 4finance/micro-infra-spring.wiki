@@ -20,7 +20,7 @@ This project supports reading configuration from one, globally managed directory
 
 The base directory takes `CONFIG_FOLDER` (e.g. `/home/user/properties`) and `APP_ENV` (e.g. `prod`) system properties/environment variables into account, for example. `/home/user/properties/prod/com/ofg/`...
 
-Configuration files from `common` directory can be shared across all envirenments.
+Configuration files from `common` directory can be shared across all environments.
 
 For the aforementioned setup the following configuration files are scanned:
 
