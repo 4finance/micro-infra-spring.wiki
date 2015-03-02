@@ -102,7 +102,9 @@ Where
 * `encrypt.key` is a symmetric key for decrypting secret properties
 * `spring.cloud.config.enabled` disables built-in Spring Cloud [property resolution](http://projects.spring.io/spring-cloud/spring-cloud.html#customizing-bootstrap-property-sources)
 
-All of the above can be either system properties (`-D`) or environment variables. Make sure `encrypt.key` is accessible publicly.
+All of the above can be either system properties (`-D`) or environment variables. Environment variables must be written camel case with underscores. For example encrypt.key should be changed to ENCRYPT_KEY.
+
+Make sure `encrypt.key` is accessible publicly.
 
 ## Different configuration file name
 
