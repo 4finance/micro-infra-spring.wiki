@@ -20,10 +20,14 @@ This project supports reading configuration from one, globally managed directory
 
 The base directory takes `CONFIG_FOLDER` (e.g. `/home/user/properties`) and `APP_ENV` (e.g. `prod`) system properties/environment variables into account, for example. `/home/user/properties/prod/com/ofg/`...
 
+common/global.(yaml|properties) configuration files can be shared accross all microservices.
+
 Configuration files from `common` directory can be shared across all environments.
 
 For the aforementioned setup the following configuration files are scanned:
 
+* `/home/user/properties/common/global.properties`
+* `/home/user/properties/common/global.yaml`
 * `/home/user/properties/common/com/ofg/service.properties`
 * `/home/user/properties/common/com/ofg/service.yaml`
 * `/home/user/properties/prod/com/ofg/service.properties`
