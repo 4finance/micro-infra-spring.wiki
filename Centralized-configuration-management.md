@@ -37,7 +37,7 @@ Order is important, in case of duplicated keys last configuration option overrid
 
 # Encrypting confidential properties
 
-If configuration option should be kept in secret, we can still put it in global, public repository. Just encrypt it (see `aes.rb`) using symmetric key and prefix with `{cipher}`. The application will automatically decrypt it with provided key.
+If configuration option should be kept in secret, we can still put it in global, public repository. Just encrypt it (see `aes.rb`) using symmetric key and prefix with `{cipher}`. The application will automatically decrypt it with provided key. Please make sure that a value is surrounded by quotes. In yaml {} means a map.
 
 Encrypted keys in `.properties` file:
 
