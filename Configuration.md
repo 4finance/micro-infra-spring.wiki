@@ -7,10 +7,11 @@ Library can be configured in multiple ways, compatible with Spring Boot, i.e. yo
 | graphite.publishing.enabled | Allows disabling metric publishing to Graphite altogether | true |
 | graphite.publishing.interval | Interval (in milliseconds) when metrics are published | 15000 |
 | hystrix.stream-servlet.path | Path to streaming servlet, publish Hystrix statistics | /health/hystrix.stream |
-| metrics.path.app | Application name, as used in Graphite to construct metric path | service-name |
+| metrics.path.app | Application name, as used in Graphite to construct metric path (e.g.: `apps.prod.pl.service-name.node...` and custom metric names follow) | service-name |
 | metrics.path.country | Country name, see above | pl |
 | metrics.path.environment | Environment (production, test, etc.), see above | test |
-| metrics.path.root | Root path name for Graphite, see above. E.g.: `apps.prod.pl.service-name...` and custom metric names follow | apps |
+| metrics.path.node | Node name, see above | InetAddress.localHost.hostName |
+| metrics.path.root | Root path name for Graphite, see above | apps |
 | microservice.config.file | Location of microservice descriptor, see: [micro-deps](https://github.com/4finance/micro-infra-spring/blob/master/micro-deps/micro-deps/README.md)  | classpath:microservice.json |
 | microservice.host | Host name of this microservice's server | discovered automatically |
 | microservice.port | TCP/IP port to run microservice, you can also use `port` system property or `server.port` environment variable | 8080 |
