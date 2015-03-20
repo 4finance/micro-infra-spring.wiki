@@ -91,23 +91,40 @@ serviceRestClient.forService('cola').
 
 This client has built in retrying mechanism supported:
 
-	@Autowired
-	AsyncRetryExecutor executor
+```groovy
+@Autowired
+AsyncRetryExecutor executor
 
-	serviceRestClient
-	        .forExternalService()
-	        .retryUsing(
-	            executor
-	                    .withMaxRetries(5)
-	                    .withFixedBackoff(2_000)
-	                    .withUniformJitter())
-	        .delete()
-	        .onUrl(SOME_SERVICE_URL)
-	        .ignoringResponseAsync()
+serviceRestClient
+        .forExternalService()
+        .retryUsing(
+            executor
+                    .withMaxRetries(5)
+                    .withFixedBackoff(2_000)
+                    .withUniformJitter())
+        .delete()
+        .onUrl(SOME_SERVICE_URL)
+        .ignoringResponseAsync()
+```
 
 If you are using retry mechanism, another features is enabled - asynchronous invocation. By appending `Async`
 to last method you will get `ListenableFuture` instance. This way you can easily run multiple requests
 concurrently, combine them, etc.
+
+#### Hystrix support
+
+Every REST call can be optionally wrapped in [Hystrix](https://github.com/Netflix/Hystrix) command. In case of retries every retry attempt is a separate command:
+
+```groovy
+serviceRestClient.forExternalService()
+    .get()
+    .withCircuitBreaker(
+        HystrixCommand.Setter.withGroupKey(HystrixCommandGroupKey.Factory.asKey("Group"))
+            .andCommandKey(HystrixCommandKey.Factory.asKey("Command")))
+    .onUrl("http://localhost:8080/ping")
+    .andExecuteFor()
+    .anObject().ofType(String.class)
+```
 
 ### Module configuration
 
