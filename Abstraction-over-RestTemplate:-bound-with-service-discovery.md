@@ -87,6 +87,28 @@ serviceRestClient.forService('cola').
                  ofType(String)
 ```
 
+#### Asynchronous retry mechanism
+
+This client has built in retrying mechanism supported:
+
+	@Autowired
+	AsyncRetryExecutor executor
+
+	serviceRestClient
+	        .forExternalService()
+	        .retryUsing(
+	            executor
+	                    .withMaxRetries(5)
+	                    .withFixedBackoff(2_000)
+	                    .withUniformJitter())
+	        .delete()
+	        .onUrl(SOME_SERVICE_URL)
+	        .ignoringResponseAsync()
+
+If you are using retry mechanism, another features is enabled - asynchronous invocation. By appending `Async`
+to last method you will get `ListenableFuture` instance. This way you can easily run multiple requests
+concurrently, combine them, etc.
+
 ### Module configuration
 
 If you want to use only this module just add a dependency:
