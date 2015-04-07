@@ -108,7 +108,7 @@ Where
 
 All of the above can be either system properties (`-D`) or environment variables. Environment variables must be written camel case with underscores. For example encrypt.key should be changed to ENCRYPT_KEY.
 
-Make sure `encrypt.key` is accessible publicly.
+Make sure `encrypt.key` is NOT accessible publicly.
 
 ## Different configuration file name
 
