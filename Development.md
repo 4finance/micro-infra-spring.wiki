@@ -4,19 +4,19 @@
 
 ## Troubleshooting
 
-### Why do I see in logs: "`WARNING. It seems your JDK does not support strong encryption. Install Java Cryptography Extension (JCE) Unlimited Strength for Oracle JDK or use OpenJDK to have support for property decryption.`"?
+#### Why do I see in logs: "`WARNING. It seems your JDK does not support strong encryption. Install Java Cryptography Extension (JCE) Unlimited Strength for Oracle JDK or use OpenJDK to have support for property decryption.`"?
 
 [[Centralized configuration management]] requires strong cryptographic algorithms for encrypting keys. Install Java JCE US for Oracle JDK: [for Java 7](http://www.oracle.com/technetwork/java/javase/downloads/jce-7-download-432124.html) and [Java 8](http://www.oracle.com/technetwork/java/javase/downloads/jce8-download-2133166.html). 
 
 Alternatively you can use [OpenJDK](http://openjdk.java.net/).
 
-### Why running tests in Idea fails with `Exception in thread "org.spockframework.runtime.RunContext.stop()" java.lang.AbstractMethodError`?
+#### Why running tests in Idea fails with `Exception in thread "org.spockframework.runtime.RunContext.stop()" java.lang.AbstractMethodError`?
 
 ~~**Workaround**. Locally change Spock dependencies for in build.gradle for micro-deps-spring-test-config from `"org.spockframework:spock-core:$spock07Version"` to `"org.spockframework:spock-core"`.~~
 
 There should not be any problem with running tests from Idea anymore.
 
-### How can I install SNAPSHOT version to local repository to test with other project (e.g. boot-microservice)?
+#### How can I install SNAPSHOT version to local repository to test with other project (e.g. boot-microservice)?
 
 Gradle build uses `maven-publish` plugin. To install current version into local Maven repository use:
 
