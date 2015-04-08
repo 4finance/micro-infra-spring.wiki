@@ -30,4 +30,4 @@ or in short:
 
     ./gradlew cV
 
-**Note**. Due to [issue #14](https://github.com/4finance/stub-runner/issues/14) in Axion to not override downloaded release version you should always have local commit before installing the SNAPSHOT version (uncommitted local changes do not count).
+**Note**. Due to [issue #17](https://github.com/allegro/axion-release-plugin/issues/17) in Axion to not override downloaded release version you should always have local commit before installing the SNAPSHOT version (uncommitted local changes do not count).
