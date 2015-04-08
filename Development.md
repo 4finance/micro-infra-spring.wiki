@@ -8,7 +8,10 @@
 
 [[Centralized configuration management]] requires strong cryptographic algorithms for encrypting keys. Install Java JCE US for Oracle JDK: [for Java 7](http://www.oracle.com/technetwork/java/javase/downloads/jce-7-download-432124.html) and [Java 8](http://www.oracle.com/technetwork/java/javase/downloads/jce8-download-2133166.html). 
 
+Please pay attention where the new jars are places. It should be **`$JAVA_HOME/jre/lib/security`** (not directly in lib/security for JDK).
+
 Alternatively you can use [OpenJDK](http://openjdk.java.net/).
+
 
 #### Why running tests in Idea fails with `Exception in thread "org.spockframework.runtime.RunContext.stop()" java.lang.AbstractMethodError`?
 
