@@ -75,6 +75,10 @@ and decrypt whole file:
 
 This message on startup is slightly misleading, most likely your `encrypt.key` is incorrect.
 
+>     WARNING. It seems your JDK does not support strong encryption
+
+See general development troubleshooting [section](https://github.com/4finance/micro-infra-spring/wiki/Development#why-do-i-see-in-logs-warning-it-seems-your-jdk-does-not-support-strong-encryption-install-java-cryptography-extension-jce-unlimited-strength-for-oracle-jdk-or-use-openjdk-to-have-support-for-property-decryption).
+
 # Refreshing configuration
 
 When you modify (preferably via centralized git repository) given configuration file, this module will automatically discover it and refresh chosen beans. If your bean wants to take advantage of configuration updates, simply annotate with `@RefreshScope`:
