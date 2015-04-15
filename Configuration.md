@@ -39,4 +39,5 @@ Library can be configured in multiple ways, compatible with Spring Boot, i.e. yo
 | stubrunner.stubs.group | Maven group where stub definitions of this microservice are located | com.ofg |
 | stubrunner.stubs.module | Maven artifact, see above | stub-definitions |
 | stubrunner.stubs.repository.root | Maven repository where collaborator's stubs are published | http://nexus.4finance.net/content/repositories/Pipeline |
+|stubrunner.work-offline| forces offline work | false |
 | zookeeper.standalone.enabled | Use standalone ZooKeeper, no matter what profile is used | false |
