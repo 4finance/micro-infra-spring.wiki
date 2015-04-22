@@ -56,18 +56,20 @@ or in YAML:
 
 You can use [`aes.rb`](https://github.com/4finance/micro-infra-spring/blob/master/micro-infra-spring-config/src/main/ruby/aes.rb) to encrypt arbitrary text using *master password* (see `encrypt.key`):
 
-    $ ruby aes.rb -e S3cret "master password"
+    $ ruby aes.rb -e 'S3cret' 'master password'
     {cipher}68854851c84984d6e188c9615a44e5122db7ec46f34a468a60ff7ca4efde2779
 
 decrypt it:
 
-    $ ruby aes.rb -d 68854851c84984d6e188c9615a44e5122db7ec46f34a468a60ff7ca4efde2779 "master password"
+    $ ruby aes.rb -d '68854851c84984d6e188c9615a44e5122db7ec46f34a468a60ff7ca4efde2779' 'master password'
     S3cret
 
 and decrypt whole file:
 
-    $ ruby aes.rb -f micro-app-pl.yaml "master password"
+    $ ruby aes.rb -f micro-app-pl.yaml 'master password'
     ...
+
+It is important to use single quotation mark (') if you have a dollar ($) in your password. 
 
 ## Troubleshooting
 
