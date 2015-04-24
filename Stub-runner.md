@@ -39,6 +39,6 @@ stubrunner.stubs.group=com.ofg
 # stubsModule module name of the dependency containing stub mappings
 stubrunner.stubs.module=stub-definitions
 
-# when set to **true**, stubs already in local repository are ignored and resolved from the remote repository instead
+# when set to **true**, stubs already in local repository are used instead of calling remote repository. If the stubs haven't been found a request will be sent to the remote repository
 stubrunner.work-offline=false
 ```
