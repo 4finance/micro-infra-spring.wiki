@@ -40,5 +40,5 @@ stubrunner.stubs.group=com.ofg
 stubrunner.stubs.module=stub-definitions
 
 # when set to **true**, stubs already in local repository are ignored and resolved from the remote repository instead
-stubrunner.skip-local-repo=false
+stubrunner.work-offline=false
 ```
