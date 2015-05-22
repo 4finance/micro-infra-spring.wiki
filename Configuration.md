@@ -7,6 +7,7 @@ Library can be configured in multiple ways, compatible with Spring Boot, i.e. yo
 | graphite.publishing.enabled | Allows disabling metric publishing to Graphite altogether | true |
 | graphite.publishing.interval | Interval (in milliseconds) when metrics are published | 15000 |
 | hystrix.stream-servlet.path | Path to streaming servlet, publish Hystrix statistics | /health/hystrix.stream |
+| metrics.jvm.path.base | JVM metrics path base | jvm |
 | metrics.path.app | Application name, as used in Graphite to construct metric path (e.g.: `apps.prod.pl.service-name.node...` and custom metric names follow) | service-name |
 | metrics.path.country | Country name, see above | pl |
 | metrics.path.environment | Environment (production, test, etc.), see above | test |
