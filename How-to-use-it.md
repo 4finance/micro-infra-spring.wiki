@@ -2,6 +2,27 @@
 
 Just clone [`boot-microservice`](https://github.com/4finance/boot-microservice) sample project and look around.
 
+## How to use it with Spring Boot?
+
+If you want to profit from the whole core stack presented above just add a dependency:
+
+```groovy
+repositories {
+    jcenter()
+}
+
+dependencies {
+    compile 'com.ofg:micro-infra-spring-boot-starter:0.8.20'
+}
+```
+and enable it:
+
+```groovy
+@SpringBootApplication
+class YourMainClass {
+}
+```
+
 ## How to use all of the core parts of the system?
 
 ### With Swagger
