@@ -23,6 +23,8 @@ class YourMainClass {
 }
 ```
 
+if you want to use only parts of the system just scroll to the bottom of this page for more info.
+
 ## How to use all of the core parts of the system?
 
 ### With Swagger
@@ -48,18 +50,6 @@ and enable microservice stack with swagger api documentation.
 class MyWebAppConfiguration {
 }
 ```
-
-In [Spring Boot](http://projects.spring.io/spring-boot/) projects __micro-infra-spring__ will work out of the box without any configuration needed.
-
-```groovy
-@Configuration
-@ComponentScan
-@EnableAutoConfiguration       // spring boot autoconfiguration
-class MyWebAppConfiguration {
-}
-```
-
-
 ### Without Swagger
 
 If you don't want to add Swagger and still want to have the whole base functionality just add a enable microservice stack without swagger:
@@ -82,9 +72,6 @@ and
 class MyWebAppConfiguration {
 }
 ```
-
-Second step is required only if you are not using [Spring Boot](http://projects.spring.io/spring-boot/). 
-
 Swagger is enabled automatically when annotation `com.wordnik.swagger.annotations.Api` is used. To disable this feature use VM argument:
 
     -Dcom.ofg.infra.microservice.documentation.auto=false
