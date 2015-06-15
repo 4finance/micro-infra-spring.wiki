@@ -7,7 +7,7 @@ If you select this module we will give you two publishers (Graphite - __Graphite
 As a Spring bean we are providing beans (including __MetricRegistry__ that is required by all metrics) that will take care of the metric name standards that we have in 4finance:
 
 ```
- (root-name).(environment).(country).(application-name).(metric-name)
+ (root-name).(environment).(country).(application-name).(metric-name).(node-name)
 ```
 
 It is possible to switch off metrics publishing to Graphite using configuration parameter `graphite.publishing.enabled`. It accepts following values: **on | true | yes** to enable publishing and **off | false | no** to disable it.
@@ -41,7 +41,7 @@ class MatchProbabilityMetrics {
 Example of a metric path (for different measurements of high probability of locations of tweets)
 
 ```
-apps.test.pl.twitter-places-analyzer.places.analyzed.probability.high
+apps.test.pl.apl-001.twitter-places-analyzer.places.analyzed.probability.high
 ```
 
 ### Metrics properties 
@@ -73,6 +73,9 @@ metrics.path.country=pl
 
 # Your app name
 metrics.path.app=service-name
+
+# Node name
+metrics.path.node=apl-001
 ```
 
 ### Module configuration
