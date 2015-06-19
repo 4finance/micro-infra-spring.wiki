@@ -30,7 +30,7 @@ Library can be configured in multiple ways, compatible with Spring Boot, i.e. yo
 | rest.client.maxLogResponseChars | Maximum number of characters of each REST client response to log. 0 will skip logging altogether | 4096 |
 | rest.client.readTimeout | Timeout (in milliseconds) to wait for response, negative means no timeout | -1 |
 | rest.correlationId.skipPattern | Triggering some requests (e.g. static resources) should not generate new correlation ID | `\/api-docs.*|\/autoconfig|\/configprops|\/dump|\/info|\/metrics.*|\/mappings|\/trace|\/swagger.*|.*\.png|.*\.css|.*\.js|.*\.html` |
-| retry.threads | How many threads to use when asynchronously retrying REST calls | 10 |
+| rest.client.retry.threads | How many threads to use when asynchronously retrying REST calls | 10 |
 | service.resolver.connection.retry.baseSleepMs | Initial amount of milliseconds to wait between retries | 50 |
 | service.resolver.connection.retry.maxRetries | Max number of retries | 20 |
 | service.resolver.connection.retry.maxSleepMs | Max amount of milliseconds to wait between retries | 500 |
