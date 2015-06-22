@@ -1,6 +1,6 @@
 ### Description
 
-This project reuses the beans and configurations set up in the [micro-deps-spring-config](https://github.com/4finance/micro-infra-spring/blob/master/micro-deps/README.md) project. Please check the documentation of that project to receive more in depth information about its content.
+This project reuses the beans and configurations set up in the [micro-deps-spring-config](https://github.com/4finance/micro-infra-spring/blob/master/micro-deps/micro-deps-spring-config/README.md) project. Please check the documentation of that project to receive more in depth information about its content.
 
 To put it briefly we are setting up via `@EnableServiceDiscovery`. This annotation imports  __ServiceDiscoveryConfiguration__ that imports __ServiceResolverConfiguration__ configurations and beans that provide (names in brackets are names of classes)
 
