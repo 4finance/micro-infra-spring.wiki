@@ -14,7 +14,7 @@ To deal with all of those approaches we:
 
 ### Hystrix
 
-Additionally we support [Hystrix](https://github.com/Netflix/Hystrix). [Correlation ID](https://github.com/4finance/micro-infra-spring/wiki/CorrelationId-setting#hystrix) components allow propagating correlation ID through Hystrix commands. Because Hystrix uses separate thread pools, correlation ID will get lost. In order to take advantage of request tracking across multiple systems, replace built-in `HystrixCommand` with `CorrelatedCommand`:
+Additionally we support [Hystrix](https://github.com/Netflix/Hystrix). `CorrelatedCommand` class allows propagating correlation ID through Hystrix commands. Because Hystrix uses separate thread pools, correlation ID will get lost. In order to take advantage of request tracking across multiple systems, replace built-in `HystrixCommand` with `CorrelatedCommand`:
 
 ```groovy
 new CorrelatedCommand<String>(withGroupKey(asKey("KEY"))) {
