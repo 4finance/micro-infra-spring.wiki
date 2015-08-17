@@ -21,7 +21,7 @@ To ensure you're using the latest stubs, set configuration property `stubrunner.
 
 **NOTE!**
 
-One building a stub remember to put the output Wiremock contracts in a subfolder called `mappings`. In the future this constraint will be removed but until then please put it there. An example of those mappings is here - https://github.com/4finance/boot-microservice/tree/master/repository/mappings.
+One building a stub remember to put the output Wiremock contracts in a subfolder called `mappings`. In the future this constraint will be removed but until then please put it there. An example of Accurest DSLs is here - https://github.com/4finance/boot-microservice/tree/master/repository/mappings and the output stubs are configured here https://github.com/4finance/boot-microservice/blob/master/gradle/test.gradle#L7 to be placed under the `mappings` folder.
 
 # Configuration
 
