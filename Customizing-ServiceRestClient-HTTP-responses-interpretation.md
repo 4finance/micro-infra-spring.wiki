@@ -1,6 +1,6 @@
 By default ServiceRestClient will rethrow exceptions from underlying [RestTemplate](http://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/web/client/RestTemplate.html) class when server returns HTTP error codes. Sometimes this behaviour is unwanted, because server may send additional data in request body which may be important for further processing. Rethrowing exceptions may be disabled by defining custom ResponseErrorHandler and passing it to [RestTemplate](http://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/web/client/RestTemplate.html). Check example code below:
 
-```
+```java
 import java.io.IOException;
 
 import org.slf4j.Logger;
