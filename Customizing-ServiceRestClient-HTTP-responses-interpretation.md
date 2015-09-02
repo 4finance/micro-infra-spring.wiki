@@ -20,7 +20,10 @@ import com.ofg.infrastructure.web.resttemplate.fluent.ServiceRestClient;
 @Configuration
 public class QuietServiceRestClientConfiguration {
 
+    public static final String QUIET_QUALIFIER = "quietQualifier";
+
     @Bean
+    @Qualifier(QUIET_QUALIFIER)
     ServiceRestClient quietServiceRestClient(ServiceResolver serviceResolver,
                                                     ServiceConfigurationResolver configurationResolver,
                                                     RestOperations restOperations) {
@@ -28,6 +31,7 @@ public class QuietServiceRestClientConfiguration {
     }
 
     @Bean
+    @Qualifier(QUIET_QUALIFIER)
     public RestOperations quietRestOperations() {
         RestTemplate restTemplate = new RestTemplate();
         restTemplate.setErrorHandler(new QuietResponseErrorHandler());
