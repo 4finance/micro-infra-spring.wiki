@@ -15,6 +15,7 @@ Here you can find detailed information about the project:
     * [[CorrelationId setting]]
     * [[Request body logging]]
     * [[Customized REST template]]
+    * [[Customizing ServiceRestClient HTTP responses interpretation]]
     * [[Abstraction over RestTemplate: bound with service discovery]]
     * [[JSON processing features with Jackson configuration]]
   * Swagger
