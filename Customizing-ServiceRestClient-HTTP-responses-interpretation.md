@@ -26,7 +26,7 @@ public class QuietServiceRestClientConfiguration {
     @Qualifier(QUIET_QUALIFIER)
     ServiceRestClient quietServiceRestClient(ServiceResolver serviceResolver,
                                                     ServiceConfigurationResolver configurationResolver,
-                                                    RestOperations restOperations) {
+                                                    @Qualifier(QUIET_QUALIFIER) RestOperations restOperations) {
         return new ServiceRestClient(restOperations, serviceResolver, configurationResolver);
     }
 
