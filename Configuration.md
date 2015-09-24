@@ -1,4 +1,4 @@
-Library can be configured in multiple ways, compatible with Spring Boot, i.e. you can use `.properties`, `.yaml` and JVM options. Below you will find exhaustive list of configuration options recignized by this library:
+Library can be configured in multiple ways, compatible with Spring Boot, i.e. you can use `.properties`, `.yaml` and JVM options. Below you will find exhaustive list of configuration options recognized by this library:
 
 | Property        | Description   | Default value |
 | --------------- | ------------- | ------------- | 
