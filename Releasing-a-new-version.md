@@ -11,4 +11,4 @@ More details are available in [micro-common-release wiki](https://github.com/4fi
 
 ## Release notes
 
-The person triggering a release should also create a [release notes](https://github.com/4finance/micro-infra-spring/releases) using GitHub interface.
+The person triggering a release should also create a [release notes](https://github.com/4finance/micro-infra-spring/releases) using GitHub interface (manually due to [#12](https://github.com/4finance/micro-common-release/issues/12)).
