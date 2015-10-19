@@ -70,10 +70,15 @@ logs.config[i].filteredReqHeaders[j] = header-req-to-remove-1
 logs.config[i].filteredReqHeaders[j] = header-req-to-remove-2
 logs.config[i].filteredResHeaders[k] = header-res-to-remove-1
 logs.config[i].filteredResHeaders[k] = header-res-to-remove-2
+logs.config[i].filteredResFields[l] = acceptNews
+logs.config[i].filteredResFields[l] = actualFrom
+logs.config[i].filteredResFields[l] = location2
+logs.config[i].filteredResFields[l] = declaredBudget
 ```
 where:
-* i - index of element in config collection (values: from 1 .. n, value 0 is reserved by default config please do not use it)
-* skipAll - allows on omitting logs creation for defined element (values true/false)   
+* __i__ - index of element in config collection (values: from 1 .. n, value 0 is reserved by default config please do not use it)
+* __skipAll__ - allows on omitting logs creation for defined element (values true/false)  
+* __methodPattern__ - RegEx pattern with definition of HTTP method for which config element should be applied 
 
 
 
