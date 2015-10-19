@@ -58,7 +58,7 @@ This module is responsible for logging entire HTTP communication for incoming an
 
 By default all communication is logged with exception of all communication performed by internal mechanisms of micro-infra-spring such as swagger/metrics/... and etc. 
 
-#### Example of usage
+#### Definition
 
 Configuration of logging mechanism should be located in application.properties file and it is done by adding new elements in config collection as follows:
 
@@ -108,6 +108,64 @@ It is possible to define custom obfuscation service and override current mechani
 #### PayloadObfuscator customization 
 
 Currently micro-infra-spring supports two types of payloads that can be obfuscated in logging mechanism :  XML and JSON. If it is required you can add new types by creation of new spring bean that extends AbstractPayloadObfuscator and provide proper implementation of abstract methods as contract requires.
+
+#### Example of usage
+
+```
+logs.config[1].skipAll = false
+logs.config[1].methodPattern = POST
+logs.config[1].urlPattern = /logTestJsonSkipHeaders
+logs.config[1].filteredReqHeaders[0] = header-req-to-remove-1
+logs.config[1].filteredReqHeaders[1] = header-req-to-remove-2
+logs.config[1].filteredResHeaders[0] = header-res-to-remove-1
+logs.config[1].filteredResHeaders[1] = header-res-to-remove-2
+```
+
+```
+logs.config[2].skipAll = false
+logs.config[2].methodPattern = POST
+logs.config[2].urlPattern = /logTestJsonObfuscateFieldsMsg
+logs.config[2].filteredReqFields[0] = companyBankAccount
+logs.config[2].filteredReqFields[1] = activeFrom
+logs.config[2].filteredReqFields[2] = limit
+logs.config[2].filteredReqFields[3] = requiredAdditionalDocuments
+```
+
+```
+logs.config[3].skipAll = false
+logs.config[3].methodPattern = GET
+logs.config[3].urlPattern = /logTestJsonObfuscateFieldsMsg
+logs.config[3].filteredResFields[0] = companyBankAccount
+logs.config[3].filteredResFields[1] = activeFrom
+logs.config[3].filteredResFields[2] = limit
+logs.config[3].filteredResFields[3] = requiredAdditionalDocuments
+```
+
+```
+logs.config[4].skipAll = false
+logs.config[4].methodPattern = POST
+logs.config[4].urlPattern = /logTestXmlObfuscateFieldsMsg
+logs.config[4].filteredReqFields[0] = acceptNews
+logs.config[4].filteredReqFields[1] = actualFrom
+logs.config[4].filteredReqFields[2] = location2
+logs.config[4].filteredReqFields[3] = declaredBudget
+```
+
+```
+logs.config[5].skipAll = false
+logs.config[5].methodPattern = GET
+logs.config[5].urlPattern = /logTestXmlObfuscateFieldsMsg
+logs.config[5].filteredResFields[0] = acceptNews
+logs.config[5].filteredResFields[1] = actualFrom
+logs.config[5].filteredResFields[2] = location2
+logs.config[5].filteredResFields[3] = declaredBudget
+```
+
+```
+logs.config[6].skipAll = true
+logs.config[6].methodPattern = GET
+logs.config[6].urlPattern = /logTestJsonSkip
+```
 
 
 
