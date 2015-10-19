@@ -120,7 +120,7 @@ logs.config[1].filteredReqHeaders[1] = header-req-to-remove-2
 logs.config[1].filteredResHeaders[0] = header-res-to-remove-1
 logs.config[1].filteredResHeaders[1] = header-res-to-remove-2
 ```
-Removes headers 'header-req-to-remove-1' and 'header-req-to-remove-2' from request/response log message for all HTTP POST calls and with URL context ```/logTestJsonSkipHeaders```    
+Removes headers:  ```header-req-to-remove-1, header-req-to-remove-2 ``` from request/response log message for all HTTP POST calls and with URL context ```/logTestJsonSkipHeaders```    
 
 
 ```
@@ -143,33 +143,16 @@ logs.config[3].filteredResFields[1] = activeFrom
 logs.config[3].filteredResFields[2] = limit
 logs.config[3].filteredResFields[3] = requiredAdditionalDocuments
 ```
-
-```
-logs.config[4].skipAll = false
-logs.config[4].methodPattern = POST
-logs.config[4].urlPattern = /logTestXmlObfuscateFieldsMsg
-logs.config[4].filteredReqFields[0] = acceptNews
-logs.config[4].filteredReqFields[1] = actualFrom
-logs.config[4].filteredReqFields[2] = location2
-logs.config[4].filteredReqFields[3] = declaredBudget
+Obfuscates response body fields with name : ```companyBankAccount , activeFrom , limit, requiredAdditionalDocuments ``` from log message for all HTTP GET calls and with URL context ```/logTestJsonObfuscateFieldsMsg ```  
 ```
 
-```
-logs.config[5].skipAll = false
-logs.config[5].methodPattern = GET
-logs.config[5].urlPattern = /logTestXmlObfuscateFieldsMsg
-logs.config[5].filteredResFields[0] = acceptNews
-logs.config[5].filteredResFields[1] = actualFrom
-logs.config[5].filteredResFields[2] = location2
-logs.config[5].filteredResFields[3] = declaredBudget
-```
 
 ```
 logs.config[6].skipAll = true
-logs.config[6].methodPattern = GET
+logs.config[6].methodPattern = .*
 logs.config[6].urlPattern = /logTestJsonSkip
 ```
-
+No logs messages for all HTTP GET calls and with URL context ```/logTestJsonSkip ``` 
 
 
   
