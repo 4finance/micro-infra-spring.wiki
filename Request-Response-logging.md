@@ -97,7 +97,9 @@ logs.config[1].filteredResFields[0] = acceptNews
 logs.config[1].filteredReqFields[0] = acceptNews 
 ```
 
-
+Output log when ever fields name will occur in body it will be :
+ * in XML request/response __<acceptNews>REMOVED</acceptNews>__
+ * in JSON request/response __acceptNews:REMOVED__
 
 
 
