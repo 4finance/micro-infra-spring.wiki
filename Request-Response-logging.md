@@ -50,4 +50,9 @@ request.payload.logging.maxlength:1000
 
 #### Description
 
-This module is responsible for logging entire HTTP communication for incoming and outgoing requests for new developed HTTP components. In the log file you can find now information about every custom call such as: URL, HEADERs, STATUS and BODY. It registers a __HttpControllerCallLogger__ and __HttpClientCallLogger__ which performs necessary work for you.  
+This module is responsible for logging entire HTTP communication for incoming and outgoing requests for new developed HTTP components. In the log file you can find now information about every custom call such as: URL, HEADERs, STATUS and BODY. It registers a __HttpControllerCallLogger__ and __HttpClientCallLogger__ which performs necessary work for you. New logging mechanism introduces few additional features such as (data in logs files) :
+
+*  configurable whitelist/blacklist per CONTEXT and HTTP method
+*  filtering HTTP request/response headers
+*  fields obfuscation for request/response body (JSON/XML)
+  
