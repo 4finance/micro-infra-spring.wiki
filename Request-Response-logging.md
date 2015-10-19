@@ -107,7 +107,7 @@ It is possible to define custom obfuscation service and override current mechani
 
 #### PayloadObfuscator customization 
 
-Currently micro-infra-spring supports two types of payloads that can be obfuscated in logging mechanism :  XML and JSON. If it is required you can introduce handling for new types of payloads by creation of spring bean with new class that extends AbstractPayloadObfuscator and provide proper implementation of abstract methods as contract requires.
+Currently micro-infra-spring supports two types of payloads that can be obfuscated in logging mechanism :  XML and JSON. If it is required you can introduce handling for new types of payloads by creation of spring bean with new class that extends AbstractPayloadObfuscator and provide proper implementation of abstract methods.
 
 #### Example of usage
 
@@ -132,6 +132,7 @@ logs.config[2].filteredReqFields[1] = activeFrom
 logs.config[2].filteredReqFields[2] = limit
 logs.config[2].filteredReqFields[3] = requiredAdditionalDocuments
 ```
+Obfuscates request body fields with name : ```companyBankAccount , activeFrom , limit, requiredAdditionalDocuments ``` from log message for all HTTP POST calls and with URL context ```/logTestJsonObfuscateFieldsMsg```  
 
 ```
 logs.config[3].skipAll = false
