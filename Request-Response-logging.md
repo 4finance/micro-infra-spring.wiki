@@ -103,11 +103,11 @@ Output log when ever fields name will occur in body for method POST and URL cont
 
 #### ObfuscationFieldStrategy customization 
 
-It is possible to define custom obfuscation service and override current mechanism which replace field with ```REMOVED``` string. All you need to do is to create new spring bean that implements ```ObfuscationFieldStrategy``` interface and add @Primary spring annotation.
+It is possible to define custom obfuscation service and override current mechanism which replace field with ```REMOVED``` string. All you need to do is to create spring bean with new class that implements ```ObfuscationFieldStrategy``` interface and add @Primary spring annotation.
 
 #### PayloadObfuscator customization 
 
-Currently micro-infra-spring supports two types of payloads that can be obfuscated in logging mechanism :  XML and JSON. If it is required you can add new types by creation of new spring bean that extends AbstractPayloadObfuscator and provide proper implementation of abstract methods as contract requires.
+Currently micro-infra-spring supports two types of payloads that can be obfuscated in logging mechanism :  XML and JSON. If it is required you can introduce handling for new types of payloads by creation of spring bean with new class that extends AbstractPayloadObfuscator and provide proper implementation of abstract methods as contract requires.
 
 #### Example of usage
 
@@ -120,6 +120,8 @@ logs.config[1].filteredReqHeaders[1] = header-req-to-remove-2
 logs.config[1].filteredResHeaders[0] = header-res-to-remove-1
 logs.config[1].filteredResHeaders[1] = header-res-to-remove-2
 ```
+Removes headers 'header-req-to-remove-1' and 'header-req-to-remove-2' from request/response log message for all HTTP POST calls and with URL context ```/logTestJsonSkipHeaders```    
+
 
 ```
 logs.config[2].skipAll = false
