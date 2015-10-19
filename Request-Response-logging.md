@@ -84,8 +84,16 @@ where:
 * __skipAll__ - allows on omitting logs creation for defined element (values true/false)  
 * __methodPattern__ - RegEx pattern with definition of allowed HTTP method for which config element should be applied 
 * __urlPattern__ - RegEx pattern with definition of allowed HTTP context (part of URL) for which config element should be applied 
-* __j__ - index of element in collection with definition of HTTP request headers which should be skipped in logs creation (values: from 0 .. n)
-* __k__ - index of element in collection with definition of HTTP response headers which should be skipped in logs creation (values: from 0 .. n)
+* __j__ - index of element in collection with definition of HTTP request headers which should be skipped in time of logs creation (values: from 0 .. n)
+* __k__ - index of element in collection with definition of HTTP response headers which should be skipped in time of logs creation (values: from 0 .. n)
+* __m__ - index of element in collection with definition of request body field name which should be obfuscated in time of logs creation (values: from 0 .. n)
+* __l__ - index of element in collection with definition of response body field name which should be obfuscated in time of logs creation (values: from 0 .. n)
+* __filteredReqHeaders__ - collection
+* __filteredResHeaders__ - collection
+* __filteredReqFields__ - collection
+* __filteredResFields__ - collection
+
+
 
 
 
