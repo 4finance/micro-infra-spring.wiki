@@ -93,15 +93,21 @@ There is ability to remove some parts of XML/JSON body from logged message. It i
 logs.config[i].skipAll = false
 logs.config[i].methodPattern = POST
 logs.config[i].urlPattern = /logTestObfuscation
-logs.config[1].filteredResFields[0] = acceptNews
-logs.config[1].filteredReqFields[0] = acceptNews 
+logs.config[1].filteredResFields[0] = field-name-to-obfuscate
+logs.config[1].filteredReqFields[0] = field-name-to-obfuscate 
 ```
 
 Output log when ever fields name will occur in body for method POST and URL context ```/logTestObfuscation``` it will be :
  * in XML request/response ```<acceptNews>REMOVED</acceptNews>```
  * in JSON request/response ```acceptNews:REMOVED```
 
+#### ObfuscationFieldStrategy customization 
 
+It is possible to define custom obfuscation service and override current mechanism which replace field with ```REMOVED``` string. All you need to do is to create new spring bean that implements ```ObfuscationFieldStrategy``` interface and add @Primary spring annotation.
+
+#### PayloadObfuscator customization 
+
+Currently micro-infra-spring supports two types of payloads that can be obfuscated in logging mechanism :  XML and JSON. If it is required you can add new types by creation of new spring bean that extends AbstractPayloadObfuscator and provide proper implementation of abstract methods as contract requires.
 
 
 
