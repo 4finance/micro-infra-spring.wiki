@@ -45,3 +45,9 @@ You can provide max payload that should be printed in logs by providing a proper
 ```
 request.payload.logging.maxlength:1000
 ```
+
+### Request/Response http calls logging (spring controllers and rest clients)
+
+#### Description
+
+This module is responsible for logging entire HTTP communication for incoming and outgoing requests for new developed HTTP components. In the log file you can find now information about every custom call such as: URL, HEADERs, STATUS and BODY. It registers a __HttpControllerCallLogger__ and __HttpClientCallLogger__ which performs necessary work for you.  
