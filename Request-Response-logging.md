@@ -80,7 +80,8 @@ where:
 * __skipAll__ - allows on omitting logs creation for defined element (values true/false)  
 * __methodPattern__ - RegEx pattern with definition of allowed HTTP method for which config element should be applied 
 * __urlPattern__ - RegEx pattern with definition of allowed HTTP context (part of URL) for which config element should be applied 
-* __j__ - index of element in config collection (values: from 0 .. n)
+* __j__ - index of element in collection with definition of HTTP request headers which should be skipped in logs creation (values: from 0 .. n)
+* __k__ - index of element in collection with definition of HTTP response headers which should be skipped in logs creation (values: from 0 .. n)
 
 
 
