@@ -88,10 +88,10 @@ where:
 * __k__ - index of element in collection with definition of HTTP response headers which should be skipped in time of logs creation (values: from 0 .. n)
 * __m__ - index of element in collection with definition of request body field name which should be obfuscated in time of logs creation (values: from 0 .. n)
 * __l__ - index of element in collection with definition of response body field name which should be obfuscated in time of logs creation (values: from 0 .. n)
-* __filteredReqHeaders__ - collection
-* __filteredResHeaders__ - collection
-* __filteredReqFields__ - collection
-* __filteredResFields__ - collection
+* __filteredReqHeaders__ - collection that stores request headers names to filter 
+* __filteredResHeaders__ - collection that stores response headers names to filter 
+* __filteredReqFields__ - collection that stores filed names to obfuscate from request body 
+* __filteredResFields__ - collection that stores filed names to obfuscate from response body 
 
 
 
