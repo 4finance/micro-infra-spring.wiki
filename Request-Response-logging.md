@@ -97,7 +97,7 @@ logs.config[1].filteredResFields[0] = acceptNews
 logs.config[1].filteredReqFields[0] = acceptNews 
 ```
 
-Output log when ever fields name will occur in body it will be :
+Output log when ever fields name will occur in body for method POST and URL context ```/logTestObfuscation``` it will be :
  * in XML request/response ```<acceptNews>REMOVED</acceptNews>```
  * in JSON request/response ```acceptNews:REMOVED```
 
