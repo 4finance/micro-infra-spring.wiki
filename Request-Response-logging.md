@@ -56,10 +56,23 @@ This module is responsible for logging entire HTTP communication for incoming an
 *  filtering HTTP request/response headers
 *  fields obfuscation for request/response body (JSON/XML)
 
-#### Example of usage
-
 By default all communication is logged with exception of all communication performed by internal mechanisms of micro-infra-spring such as swagger/metrics/... and etc. 
 
+#### Example of usage
+
+Configuration of logging mechanism should be located in application.properties file and it is done by adding new elements in config collection as follows:
+
+logs.config[i].skipAll = false
+logs.config[i].methodPattern = .*
+logs.config[i].urlPattern = /logTestJsonSkipHeaders.*
+logs.config[i].filteredReqHeaders[j] = header-req-to-remove-1
+logs.config[i].filteredReqHeaders[j] = header-req-to-remove-2
+logs.config[i].filteredResHeaders[k] = header-res-to-remove-1
+logs.config[i].filteredResHeaders[k] = header-res-to-remove-2
+
+where:
+i - index of element in config collection (values: from 1 .. n, value 0 is reserved by default config please do not use it)
+skipAll - allows on omitting logs creation for defined element (values true/false)   
 
 
 
