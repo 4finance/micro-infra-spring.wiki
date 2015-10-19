@@ -78,7 +78,7 @@ logs.config[i].filteredResFields[l] = declaredBudget
 where:
 * __i__ - index of element in config collection (values: from 1 .. n, value 0 is reserved by default config please do not use it)
 * __skipAll__ - allows on omitting logs creation for defined element (values true/false)  
-* __methodPattern__ - RegEx pattern with definition of HTTP method for which config element should be applied 
+* __methodPattern__ - RegEx pattern with definition of allowed HTTP method for which config element should be applied 
 
 
 
