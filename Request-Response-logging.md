@@ -1,10 +1,10 @@
-### Description
+#### Description
 
 Currently we support two ways of http request/response logging due to backward compatibility need:
 *  Request body logging (deprecated since 0.9.8)
 *  Request/Response http calls logging (spring controllers and rest clients)
 
-### Common module configuration
+#### Common module configuration
 
 If you want to use only this module just add a dependency:
 
