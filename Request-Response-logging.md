@@ -55,4 +55,13 @@ This module is responsible for logging entire HTTP communication for incoming an
 *  configurable whitelist/blacklist per CONTEXT and HTTP method
 *  filtering HTTP request/response headers
 *  fields obfuscation for request/response body (JSON/XML)
+
+#### Example of usage
+
+By default all communication is logged with exception of all communication performed by internal mechanisms of micro-infra-spring such as swagger/metrics/... and etc. 
+
+
+
+
+
   
