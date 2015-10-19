@@ -29,8 +29,8 @@ class MyWebAppConfiguration {
 ```
 
 also you have to explicitly provide __DEBUG__ logging level for this component : 
-* com.ofg.infrastructure.web.logging.RequestBodyLoggingContextFilter
-* com.ofg.infrastructure.web.logging.HttpControllerCallLogger com.ofg.infrastructure.web.logging.HttpClientCallLogger
+* com.ofg.infrastructure.web.logging.RequestBodyLoggingContextFilter (old one)
+* com.ofg.infrastructure.web.logging.HttpControllerCallLogger com.ofg.infrastructure.web.logging.HttpClientCallLogger (new one)
 
 ### Request body logging (deprecated since 0.9.8)
 
