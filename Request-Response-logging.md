@@ -79,6 +79,7 @@ where:
 * __i__ - index of element in config collection (values: from 1 .. n, value 0 is reserved by default config please do not use it)
 * __skipAll__ - allows on omitting logs creation for defined element (values true/false)  
 * __methodPattern__ - RegEx pattern with definition of allowed HTTP method for which config element should be applied 
+* __ urlPattern__ - RegEx pattern with definition of allowed HTTP context (part of URL) for which config element should be applied 
 
 
 
