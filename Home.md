@@ -13,7 +13,7 @@ Here you can find detailed information about the project:
     * [[Controller exceptions handling]]
     * [[JSON View resolving]]
     * [[CorrelationId setting]]
-    * [[Request body logging]]
+    * [[Request Response logging]]
     * [[Customized REST template]]
     * [[Customizing ServiceRestClient HTTP responses interpretation]]
     * [[Abstraction over RestTemplate: bound with service discovery]]
