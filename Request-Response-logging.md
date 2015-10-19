@@ -143,8 +143,7 @@ logs.config[3].filteredResFields[1] = activeFrom
 logs.config[3].filteredResFields[2] = limit
 logs.config[3].filteredResFields[3] = requiredAdditionalDocuments
 ```
-Obfuscates response body fields with name : ```companyBankAccount , activeFrom , limit, requiredAdditionalDocuments ``` from log message for all HTTP GET calls and with URL context ```/logTestJsonObfuscateFieldsMsg ```  
-```
+Obfuscates response body fields with name : ```companyBankAccount , activeFrom , limit, requiredAdditionalDocuments ``` from log message for all HTTP GET calls and with URL context ```/logTestJsonObfuscateFieldsMsg ``` 
 
 
 ```
