@@ -1,0 +1,45 @@
+### Description
+
+Currently we support two ways of http request/response logging due to backward compatibility need:
+*  Request body logging (deprecated since 0.9.8)
+*  Request/Response http calls logging (spring controllers and rest clients)
+
+### Common module configuration
+
+If you want to use only this module just add a dependency:
+
+```groovy
+repositories {
+    jcenter()
+}
+
+dependencies {
+    compile 'com.ofg:micro-infra-spring-base:0.5.5-SNAPSHOT'
+}
+```
+
+and enable this feature via annotation:
+
+```java
+@Configuration
+@EnableRequestBodyLogging
+class MyWebAppConfiguration {
+
+}
+```
+
+also you have to explicitly provide __DEBUG__ logging level for this component.
+
+### Request body logging (deprecated since 0.9.8)
+
+#### Description
+
+This module is responsible for logging request body in debug mode. It registers a __Log4jNestedDiagnosticContextFilter__ extension called __RequestBodyLoggingContextFilter__. 
+
+#### Example of usage
+
+You can provide max payload that should be printed in logs by providing a property like presented below (example for a payload of 1000 chars).
+
+```
+request.payload.logging.maxlength:1000
+```
