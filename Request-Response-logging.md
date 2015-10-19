@@ -93,8 +93,8 @@ There is ability to remove some parts of XML/JSON body from logged message. It i
 logs.config[i].skipAll = false
 logs.config[i].methodPattern = POST
 logs.config[i].urlPattern = /logTestObfuscation
-logs.config[i].filteredResFields[0] = field-name-to-obfuscate
-logs.config[i].filteredReqFields[0] = field-name-to-obfuscate 
+logs.config[i].filteredResFields[l] = field-name-to-obfuscate
+logs.config[i].filteredReqFields[k] = field-name-to-obfuscate 
 ```
 
 Output log when ever fields name will occur in body for method POST and URL context ```/logTestObfuscation``` it will be :
