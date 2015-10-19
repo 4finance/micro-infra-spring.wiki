@@ -85,6 +85,19 @@ where:
 * __filteredReqFields__ - collection that stores filed names to obfuscate from request body 
 * __filteredResFields__ - collection that stores filed names to obfuscate from response body 
 
+#### Body obfuscation
+
+There is ability to remove some parts of XML/JSON body from logged message. It is possible by following configuration :
+
+```
+logs.config[i].skipAll = false
+logs.config[i].methodPattern = POST
+logs.config[i].urlPattern = /logTestObfuscation
+logs.config[1].filteredResFields[0] = acceptNews
+logs.config[1].filteredReqFields[0] = acceptNews 
+```
+
+
 
 
 
