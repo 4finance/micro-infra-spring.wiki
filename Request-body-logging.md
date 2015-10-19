@@ -2,7 +2,13 @@
 
 This module is responsible for logging request body in debug mode. It registers a __Log4jNestedDiagnosticContextFilter__ extension called __RequestBodyLoggingContextFilter__. 
 
-### Example of usage
+### Request body logging (deprecated since 0.9.8)
+
+#### Description
+
+This module is responsible for logging request body in debug mode. It registers a __Log4jNestedDiagnosticContextFilter__ extension called __RequestBodyLoggingContextFilter__. 
+
+#### Example of usage
 
 You can provide max payload that should be printed in logs by providing a property like presented below (example for a payload of 1000 chars).
 
@@ -10,7 +16,7 @@ You can provide max payload that should be printed in logs by providing a proper
 request.payload.logging.maxlength:1000
 ```
 
-### Module configuration
+#### Module configuration
 
 If you want to use only this module just add a dependency:
 
