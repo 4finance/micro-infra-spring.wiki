@@ -164,16 +164,16 @@ logs:
         urlPattern: "/api-docs.*|/autoconfig|/configprops|/dump|/info|/metrics.*|/mappings|/trace|/swagger.*|.*\\.png|.*\\.css|.*\\.js|.*\\.html"
       - skipAll: false
         methodPattern: POST
-        urlPattern: "/partners/[0-9]+/agents/[0-9]+/customers/.*/applications"
+        urlPattern: "/partners/[0-9]+/agents/[0-9]+/customers/[0-9]+/applications"
         filteredReqFields: ["signature"]
       - skipAll: true
         methodPattern: POST
-        urlPattern: "/ws/partner-documents/agreement"
+        urlPattern: "/partner/[0-9]+/agreement"
       - skipAll: true
         methodPattern: POST
-        urlPattern: "/ws/clients/[0-9]+/attachments"
+        urlPattern: "/clients/[0-9]+"
       - skipAll: false
         methodPattern: POST
-        urlPattern: "/ws/communication/notification"
+        urlPattern: "/communication/notification"
         filteredReqFields: ["data"]
 ```  
