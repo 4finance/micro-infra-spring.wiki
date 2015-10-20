@@ -154,4 +154,26 @@ logs.config[4].urlPattern = /logTestJsonSkip
 No logs messages for all HTTP GET calls and with URL context ```/logTestJsonSkip ``` 
 
 
-  
+Yaml configuration
+
+```
+logs:
+   config:
+      - skipAll: true
+        methodPattern: ".*"
+        urlPattern: "/api-docs.*|/autoconfig|/configprops|/dump|/info|/metrics.*|/mappings|/trace|/swagger.*|.*\\.png|.*\\.css|.*\\.js|.*\\.html"
+      - skipAll: false
+        methodPattern: POST
+        urlPattern: "/partners/[0-9]+/agents/[0-9]+/customers/.*/applications"
+        filteredReqFields: ["signature"]
+      - skipAll: true
+        methodPattern: POST
+        urlPattern: "/ws/partner-documents/agreement"
+      - skipAll: true
+        methodPattern: POST
+        urlPattern: "/ws/clients/[0-9]+/attachments"
+      - skipAll: false
+        methodPattern: POST
+        urlPattern: "/ws/communication/notification"
+        filteredReqFields: ["data"]
+```  
