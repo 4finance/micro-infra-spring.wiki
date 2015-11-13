@@ -2,6 +2,11 @@
 
  - build project with `--parallel --configure-on-demand` - on multi-core machines it can decrease the build time by 20%+
 
+## Maintaining the "legacy" version
+
+In master ATM we have a version that supports Spring Cloud. There is a branch called "legacy" where we have the version that is not using Spring Cloud at all.
+If you want your feature to be present for applications that are using the legacy version of micro-infra-spring you'll have to apply your change also to that branch.
+
 ## Troubleshooting
 
 #### Why do I see in logs: "`WARNING. It seems your JDK does not support strong encryption. Install Java Cryptography Extension (JCE) Unlimited Strength for Oracle JDK or use OpenJDK to have support for property decryption.`"?
