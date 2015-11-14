@@ -2,7 +2,11 @@
 
 Just clone [`boot-microservice`](https://github.com/4finance/boot-microservice) sample project and look around.
 
-## Microservice descriptor
+## Spring Cloud Zookeeper support (since 2.0.1)
+
+Starting from 2.0.1 you can use the microservice descriptor like presented in [Spring Cloud Zookeeper documentation](https://github.com/spring-cloud/spring-cloud-zookeeper/blob/master/docs/src/main/asciidoc/spring-cloud-zookeeper.adoc)
+
+## Microservice descriptor(deprecated since 2.0.1)
 
 The library you're browsing is using [Curator](http://curator.apache.org/)/[ZooKeeper](http://zookeeper.apache.org/) 
 to give you proper service discovery and dependency monitoring using rather convention then configuration.
