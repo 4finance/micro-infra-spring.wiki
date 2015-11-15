@@ -1,3 +1,5 @@
+# WORKS UNTIL VERSION 2.0.1
+
 ### Description
 
 You're using Spring Reactor? Good for you! Are you using __ringBuffer__ as your default dispatcher? Great! Did you remember to pass correlationId
