@@ -13,7 +13,7 @@ Here you can find detailed information about the project:
     * [[Metrics publishing]]
     * [[Controller exceptions handling]]
     * [[JSON View resolving]]
-    * [[CorrelationId setting]]
+    * [[Distributed tracing]]
     * [[Request Response logging]]
     * [[Customized REST template]]
     * [[Customizing ServiceRestClient HTTP responses interpretation]]
