@@ -105,6 +105,16 @@ class MicroserviceMvcWiremockSpec extends MvcWiremockIntegrationSpec {
 - `CorrelationIdFilter` has been changed by `TraceFilter`
 - `HeadersSettingFilter` might be incorporated in `TraceFilter` in the subsequent Sleuth versions
 
+### Logging pattern
+
+There is a change in the logging approach since the pattern changed:
+
+```
+'%d{yyyy-MM-dd HH:mm:ss.SSSZ, Europe/Warsaw} | %-5level | %X{X-Trace-Id} | %thread | %logger{1} | %m%n'
+```
+
+What changed is that there was the `correlationId` MDC entry and now it's `X-Trace-Id`. Please ensure that your Logback configuration can parse both MDC entries.
+
 ## Workarounds (should disappear if fixed in Spring Cloud Sleuth)
 
 ### Headers are not set for "first" request
