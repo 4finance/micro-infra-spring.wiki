@@ -1,6 +1,7 @@
 ##Welcome to the micro-infra-spring wiki!
 
 Here you can find detailed information about the project:
+* [[Migrations]]
 * [[How to use it]]
 * [[How to test it]]
 * [[Project dependencies on com.ofg artifacts]]
