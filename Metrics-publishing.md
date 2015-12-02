@@ -104,4 +104,6 @@ class MyWebAppConfiguration {
 
 ### Built-in metrics
 
+! DEFAULT setting : rest.client.metrics.enabled:false
+
 When using `ServiceRestClient` library publishes many built-in metrics to Graphite, including client request latencies and volume. Moreover we automatically publish all Hystrix metrics, so you can get much longer history of circuit breaker statistics.
