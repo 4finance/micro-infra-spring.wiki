@@ -37,7 +37,7 @@ Library can be configured in multiple ways, compatible with Spring Boot, i.e. yo
 | service.resolver.url | Address to ZooKeeper, where microservice will be registered | localhost:2181 |
 | stubrunner.port.range.max | Maximum port number where library will register stubs for each microservice, one port per stub | 15000 |
 | stubrunner.port.range.min | Minimum port number, see above | 10000 |
-| stubrunner.skip-local-repo | Stub runner should always re-download stub definitions, rather than reusing local copy | false |
+| stubrunner.skip-local-repo | Stub runner should always re-download stub definitions, rather than reusing local copy | true |
 | stubrunner.stubs.group | Maven group where stub definitions of this microservice are located | com.ofg |
 | stubrunner.stubs.module | Maven artifact, see above | stub-definitions |
 | stubrunner.stubs.repository.root | Maven repository where collaborator's stubs are published | http://nexus.4finance.net/content/repositories/Pipeline |
