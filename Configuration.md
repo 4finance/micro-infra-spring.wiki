@@ -34,7 +34,7 @@ Library can be configured in multiple ways, compatible with Spring Boot, i.e. yo
 | service.resolver.connection.retry.baseSleepMs | Initial amount of milliseconds to wait between retries | 50 |
 | service.resolver.connection.retry.maxRetries | Max number of retries | 20 |
 | service.resolver.connection.retry.maxSleepMs | Max amount of milliseconds to wait between retries | 500 |
-| service.resolver.url | Address to ZooKeeper, where microservice will be registered | localhost:2181 |
+| service.resolver.url | Address to ZooKeeper, where microservice will be registered, ignored if [com.ofg.infrastructure.discovery.ZookeeperConnectorConditions](https://github.com/4finance/micro-infra-spring/blob/master/micro-deps/micro-deps-spring-config/src/main/java/com/ofg/infrastructure/discovery/ZookeeperConnectorConditions.java) are not met  | localhost:2181 |
 | stubrunner.port.range.max | Maximum port number where library will register stubs for each microservice, one port per stub | 15000 |
 | stubrunner.port.range.min | Minimum port number, see above | 10000 |
 | stubrunner.skip-local-repo | Stub runner should always re-download stub definitions, rather than reusing local copy | true |
