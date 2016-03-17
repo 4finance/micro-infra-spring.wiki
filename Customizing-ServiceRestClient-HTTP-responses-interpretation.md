@@ -57,3 +57,15 @@ public class QuietServiceRestClientConfiguration {
 }
 ```
 
+For micro-infra-spring 2 (or newer) you please use `ZookeeperDependencies` instead of deprecated `ServiceConfigurationResolver`. 
+Therefore method `quietServiceRestClient` should look like this:
+```java
+@Bean
+@Qualifier(QUIET_QUALIFIER)
+ServiceRestClient quietServiceRestClient(ServiceResolver serviceResolver,
+										 ZookeeperDependencies zookeeperDependencies,
+										 @Qualifier(QUIET_QUALIFIER) RestOperations restOperations,
+										 Trace trace) {
+	return new ServiceRestClient(restOperations, serviceResolver, zookeeperDependencies, trace);
+}
+```
