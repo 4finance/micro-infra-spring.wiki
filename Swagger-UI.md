@@ -4,7 +4,7 @@ If you are too lazy to add the swagger-ui resources manually - don't worry, we'v
 
 #### Backend API documentation
 
-Swagger UI resources are placed in __/resources/static/swagger__ folder. That means that you will have it (for Spring Boot) out of the box when you access the http://yourmicroservice.com/swagger/ URL.
+Swagger UI resources are placed in __/resources/static/swagger__ folder. That means that you will have it (for Spring Boot) out of the box when you access the http://yourmicroservice.com/swagger-ui.html URL.
 
 #### Overriding default Swagger-UI
 
