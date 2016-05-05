@@ -20,7 +20,7 @@ there you can provide custom config for Swagger - for example:
 window.authorizations.add("key", new ApiKeyAuthorization("someHeaderKey", "someHeaderValue", "header"));
 ```
 
-### Module configuration
+### Module configuration - Old versions
 
 If you want to use only this module just add a dependency:
 
