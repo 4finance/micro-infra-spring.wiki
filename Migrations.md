@@ -159,4 +159,7 @@ public class OperationDeprecatedReader implements RequestMappingReader {
 
 # 0.x.x -> 2.0.8
 
-`rest.client.metrics.enabled` is disabled by default due to performance reasons.
+* Java 1.8 is required (support for java 1.8 is dropped).
+* Accurest 1.1.0-M6 is required (due to wiremock 2.0.10-beta update).
+* `rest.client.metrics.enabled` is disabled by default due to performance reasons.
+* ServiceRestClient is deprecated now! :100: 
