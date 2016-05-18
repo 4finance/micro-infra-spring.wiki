@@ -156,3 +156,7 @@ public class OperationDeprecatedReader implements RequestMappingReader {
   }
 }
 ```
+
+# 0.x.x -> 2.0.8
+
+`rest.client.metrics.enabled` is disabled by default due to performance reasons.
