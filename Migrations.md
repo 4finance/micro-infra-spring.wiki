@@ -163,3 +163,4 @@ public class OperationDeprecatedReader implements RequestMappingReader {
 * Accurest 1.1.0-M6 is required (due to wiremock 2.0.10-beta update).
 * `rest.client.metrics.enabled` is disabled by default due to performance reasons.
 * ServiceRestClient is deprecated now! :100: 
+* See also if finding more problems. [Workarounds](https://github.com/4finance/micro-infra-spring)
