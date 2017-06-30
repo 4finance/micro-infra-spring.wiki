@@ -21,7 +21,15 @@ git pull
 ./gradlew publishUploadedArtifacts -PlocalRelease
 ```
 
-For more details or in case of any problems see [micro-common-release wiki#manual-release](https://github.com/4finance/micro-common-release/wiki#manual-release)
+In case of problems with password protected SSH key in step `finalizeRelease` it can be done manually with:
+```
+./gradlew bintrayUpload -PlocalRelease
+git push --follow-tags
+```
+
+In case of problems with publishing artifacts (step `publishUploadedArtifacts`) it can be done manually form [Bintray 4finance/micro](https://bintray.com/4finance/micro) by clicking on *Publish* button.
+
+For more details see [micro-common-release wiki#manual-release](https://github.com/4finance/micro-common-release/wiki#manual-release)
 
 ## Release notes
 
