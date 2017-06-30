@@ -11,6 +11,8 @@ More details are available in [micro-common-release wiki](https://github.com/4fi
 
 ## Release legacy version
 
+**Legacy warning. The legacy version is deprecated and a manual release process was left to discourage people from the development work done in that branch. Think about migration to spring-cloud based version 2.0.**
+
 Legacy micro-infra-spring version is released manually using [micro-common-release](https://github.com/4finance/micro-common-release/) mechanism. Before you start releasing make sure you are a member of 4Finance organization in GitHub and Bintray. To make release execute:
 ```
 git checkout legacy
